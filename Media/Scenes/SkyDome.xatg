@@ -1,0 +1,41 @@
+<XFileATG Version="1.7">
+    <!-- Time: Wed Feb 27 14:07:30 2008 -->
+    <!-- Exporter: Samples Content Exporter for Maya version 1.8 (Release) -->
+    <!-- DCC: Maya 8.5 -->
+    <!-- Stats: 201 vertices, 380 triangles, 1 materials, 0.641 seconds to parse scene. -->
+    <LoadHint MeshCount="1" MaterialCount="1" FrameCount="3" />
+    <PhysicalMemoryFile BigEndian="1">scenes\SkyDome.pmem</PhysicalMemoryFile>
+    <Mesh Name="pSphereShape1">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="20">
+                <VertexDecls Count="3">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="4020" Count="201" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="4032" Size="2280" Count="1140" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1140" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="lambert1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>skydome_jpg.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <Frame Name="" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Manipulator1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000" />
+        <Frame Name="pSphere1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="pSphereShape1">
+                <AxisAlignedBoxBound Center="-0.000000, 0.500000, 0.000000" Extents="1.000000, 0.500000, 1.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert1" MaterialName="lambert1" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

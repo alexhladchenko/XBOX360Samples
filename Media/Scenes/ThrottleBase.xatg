@@ -1,0 +1,35 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Dec 15 17:51:16 2009 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.5.8 (DEBUG) -->
+    <!-- DCC: FBX SDK 6.1.0 -->
+    <!-- Stats: 24 vertices, 12 triangles, 1 materials, 0.109 seconds to parse scene. -->
+    <LoadHint MeshCount="1" MaterialCount="1" AnimationCount="0" FrameCount="2" />
+    <PhysicalMemoryFile BigEndian="1">scenes\ThrottleBase.pmem</PhysicalMemoryFile>
+    <Mesh Name="Mesh_pCube3">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="672" Count="24" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="672" Size="72" Count="36" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="36" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="lambert1" MaterialName="Default"/>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="pCube3" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_pCube3">
+                <AxisAlignedBoxBound Center="0.000000, 0.000000, 0.015522" Extents="3.272346, 0.158196, 1.232610" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert1" MaterialName="lambert1" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

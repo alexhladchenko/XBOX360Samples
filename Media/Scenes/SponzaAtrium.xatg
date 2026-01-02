@@ -1,0 +1,1674 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Mar 18 11:31:59 2008 -->
+    <!-- Exporter: Samples Content Exporter for Maya version 1.8 (Release) -->
+    <!-- DCC: Maya 8.5 -->
+    <!-- Stats: 78742 vertices, 68302 triangles, 39 materials, 5.608 seconds to parse scene. -->
+    <LoadHint MeshCount="46" MaterialCount="39" FrameCount="54" />
+    <PhysicalMemoryFile BigEndian="1">scenes\SponzaAtrium.pmem</PhysicalMemoryFile>
+    <Mesh Name="polySurfaceShape1">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="49056" Count="1752" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="49056" Size="12648" Count="6324" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a" PrimitiveType="TriangleList" StartIndex="0" IndexCount="6324" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape2">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="61728" Size="196672" Count="7024" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="258400" Size="48288" Count="24144" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="24144" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape3">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="306688" Size="26600" Count="950" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="333312" Size="6912" Count="3456" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3456" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape4">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="340224" Size="130928" Count="4676" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="471168" Size="33408" Count="16704" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="16704" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape5">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="504576" Size="42336" Count="1512" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="546912" Size="8640" Count="4320" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="4320" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape6">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="555552" Size="5600" Count="200" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="561152" Size="1152" Count="576" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="576" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape7">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="562304" Size="51632" Count="1844" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="613952" Size="9720" Count="4860" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="4860" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape8">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="623680" Size="12208" Count="436" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="635904" Size="2520" Count="1260" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1260" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape9">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="638432" Size="219548" Count="7841" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="857984" Size="62220" Count="31110" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_svod" PrimitiveType="TriangleList" StartIndex="0" IndexCount="31110" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape10">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="920224" Size="32256" Count="1152" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="952480" Size="6330" Count="3165" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_vrata_kock" PrimitiveType="TriangleList" StartIndex="0" IndexCount="726" />
+            <IBSubset Name="subset1_sp_00_vrata_krug" PrimitiveType="TriangleList" StartIndex="726" IndexCount="2439" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape11">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="958816" Size="3640" Count="130" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="962464" Size="420" Count="210" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_pod" PrimitiveType="TriangleList" StartIndex="0" IndexCount="210" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape12">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="962912" Size="40432" Count="1444" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1003360" Size="6600" Count="3300" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stup" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3300" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape13">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1009984" Size="36960" Count="1320" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1046944" Size="3840" Count="1920" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1920" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape14">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1050784" Size="64120" Count="2290" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1114912" Size="5424" Count="2712" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_svod1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2712" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape15">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1120352" Size="34048" Count="1216" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1154400" Size="4608" Count="2304" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_vijenac" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2304" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape16">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1159008" Size="49616" Count="1772" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1208640" Size="5088" Count="2544" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali5" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2544" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape17">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1213728" Size="51520" Count="1840" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1265248" Size="5472" Count="2736" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stub_baza" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2736" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape18">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1270720" Size="188720" Count="6740" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1459456" Size="29862" Count="14931" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stup_baza" PrimitiveType="TriangleList" StartIndex="0" IndexCount="14931" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape19">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1489344" Size="21728" Count="776" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1511072" Size="2880" Count="1440" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stub_baza" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1440" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape20">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1513952" Size="172032" Count="6144" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1685984" Size="20640" Count="10320" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_svod_kapitel" PrimitiveType="TriangleList" StartIndex="0" IndexCount="10320" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape21">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1706624" Size="174440" Count="6230" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1881088" Size="24192" Count="12096" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_luk_mali6" PrimitiveType="TriangleList" StartIndex="0" IndexCount="12096" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape22">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1905280" Size="71232" Count="2544" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1976512" Size="8736" Count="4368" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_svod_kapitel1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="4368" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape23">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1985248" Size="48048" Count="1716" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2033312" Size="6120" Count="3060" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_svod_kapitel2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3060" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape35">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2039456" Size="2408" Count="86" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2041888" Size="192" Count="96" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_phong1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="96" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape36">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2042080" Size="896" Count="32" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2042976" Size="96" Count="48" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_zid_vani" PrimitiveType="TriangleList" StartIndex="0" IndexCount="48" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape37">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2043072" Size="1624" Count="58" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2044704" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape38">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2044864" Size="1568" Count="56" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2046432" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape39">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2046592" Size="1344" Count="48" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2047936" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape40">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2048096" Size="1232" Count="44" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2049344" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape41">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2049504" Size="1344" Count="48" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2050848" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape42">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2051008" Size="1176" Count="42" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2052192" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape43">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2052352" Size="1624" Count="58" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2053984" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape44">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2054144" Size="1568" Count="56" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2055712" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape45">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2055872" Size="1456" Count="52" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2057344" Size="132" Count="66" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="66" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape46">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2057504" Size="448" Count="16" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2057952" Size="96" Count="48" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="48" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape47">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2058048" Size="448" Count="16" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2058496" Size="96" Count="48" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="48" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape26">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2058592" Size="2688" Count="96" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2061280" Size="288" Count="144" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stub_kut" PrimitiveType="TriangleList" StartIndex="0" IndexCount="144" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape27">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2061568" Size="7168" Count="256" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2068736" Size="768" Count="384" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_stup" PrimitiveType="TriangleList" StartIndex="0" IndexCount="384" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape28">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2069504" Size="4032" Count="144" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2073536" Size="384" Count="192" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stub" PrimitiveType="TriangleList" StartIndex="0" IndexCount="192" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape29">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2073920" Size="22848" Count="816" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2096768" Size="6912" Count="3456" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_stup1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3456" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape30">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2103680" Size="6496" Count="232" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2110176" Size="624" Count="312" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_stup1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="312" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape31">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2110816" Size="1008" Count="36" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2111840" Size="96" Count="48" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_02_reljef" PrimitiveType="TriangleList" StartIndex="0" IndexCount="48" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape32">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2111936" Size="202888" Count="7246" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2314848" Size="50112" Count="25056" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_01_luk_a5" PrimitiveType="TriangleList" StartIndex="0" IndexCount="25056" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape33">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2364960" Size="165788" Count="5921" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2530752" Size="19932" Count="9966" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_zid" PrimitiveType="TriangleList" StartIndex="0" IndexCount="7515" />
+            <IBSubset Name="subset1_sp_00_prozor" PrimitiveType="TriangleList" StartIndex="7515" IndexCount="12" />
+            <IBSubset Name="subset2_sp_00_vrata_krug1" PrimitiveType="TriangleList" StartIndex="7527" IndexCount="2439" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape34">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2550688" Size="22120" Count="790" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2572832" Size="1740" Count="870" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sp_00_prozor1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="870" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="pPlaneShape2">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="2574592" Size="29232" Count="1044" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="2603840" Size="11568" Count="5784" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_phong1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="5784" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="sp_01_luk_a" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_luk_a1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali3" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_luk_a2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_luk_a3" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_svod" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_arch_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_arch_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_vrata_kock" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_ko_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_ko_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_vrata_krug" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_kr_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_kr_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_pod" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stup" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_x01_st_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_x01_st_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali4" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_svod1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_arch_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_arch_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_vijenac" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali5" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stub_baza" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_s_ba_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_s_ba_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stup_baza" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_s_ba_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_s_ba_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_svod_kapitel" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_luk_mali6" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_svod_kapitel1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_svod_kapitel2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_00_skap_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="phong1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_black_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_black_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_zid_vani" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="lambert2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_black_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_black_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="lambert1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>skydome_jpg.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_luk_a4" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stub_kut" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_stup" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stub" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_stup1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_x01_st_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_x01_st_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_stup1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_01_stub_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_02_reljef" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_reljef_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_reljef_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_01_luk_a5" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_sp_luk_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_zid" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_kamen_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_prozor" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_prozor1_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_prozor1_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_vrata_krug1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_kr_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_vrata_kr_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sp_00_prozor1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_prozor1_jpg.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>sponza_prozor1_nrm.tga</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+        <ParamInt Name="NormalMapTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <Frame Name="" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Manipulator1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000" />
+        <Frame Name="arcs_01" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape1">
+                <AxisAlignedBoxBound Center="0.000000, 8.829599, 0.000000" Extents="10.920000, 0.799600, 2.680000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a" MaterialName="sp_01_luk_a" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_02" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape2">
+                <AxisAlignedBoxBound Center="0.000000, 8.829578, 0.000000" Extents="11.080000, 0.799579, 2.520000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a1" MaterialName="sp_01_luk_a1" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_03" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape3">
+                <AxisAlignedBoxBound Center="0.000000, 3.740000, 0.000000" Extents="10.920000, 1.140000, 2.579833" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali" MaterialName="sp_00_luk_mali" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_04" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape4">
+                <AxisAlignedBoxBound Center="0.000000, 3.740000, 0.000000" Extents="11.080000, 1.140000, 2.520000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali1" MaterialName="sp_00_luk_mali1" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_floor_long" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape5">
+                <AxisAlignedBoxBound Center="0.000000, 3.660000, 0.000000" Extents="10.920000, 1.060000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali2" MaterialName="sp_00_luk_mali2" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_floor_small" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape6">
+                <AxisAlignedBoxBound Center="0.000000, 3.660000, 0.000000" Extents="11.580000, 1.060000, 2.417465" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali3" MaterialName="sp_00_luk_mali3" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_long" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape7">
+                <AxisAlignedBoxBound Center="0.000000, 8.747177, 0.000000" Extents="10.920000, 0.717177, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a2" MaterialName="sp_01_luk_a2" />
+            </Model>
+        </Frame>
+        <Frame Name="arcs_small" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape8">
+                <AxisAlignedBoxBound Center="0.000000, 8.749599, 0.000000" Extents="11.580000, 0.719600, 2.520000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a3" MaterialName="sp_01_luk_a3" />
+            </Model>
+        </Frame>
+        <Frame Name="Camera01" Matrix="-0.305080, 0.000000, 0.952327, 0.000000, 0.008999, 0.999955, 0.002883, 0.000000, -0.952284, 0.009450, -0.305066, -0.000000, 0.410056, 2.701605, 1.656359, 1.000000">
+            <PerspectiveCamera Name="Camera0Shape1" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, -0.000000" FieldOfView="1.740122" Aspect="1.333333" ZNear="1.000000" ZFar="1000.000000" FocalLength="8.741857" />
+        </Frame>
+        <Frame Name="Camera01_Target" Matrix="-0.021338, -0.999722, -0.009992, 0.000000, -0.430862, 0.000176, 0.902418, 0.000000, -0.902166, 0.023561, -0.430746, -0.000000, -1.742025, 2.722960, 0.966935, 1.000000" />
+        <Frame Name="ceiling" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape9">
+                <AxisAlignedBoxBound Center="0.000000, 6.300000, 0.000000" Extents="16.210800, 3.700000, 7.220000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_svod" MaterialName="sp_00_svod" />
+            </Model>
+        </Frame>
+        <Frame Name="Compass01" Matrix="0.866025, 0.000000, -0.500000, 0.000000, 0.500000, 0.000000, 0.866025, 0.000000, 0.000000, -1.000000, 0.000000, -0.000000, -0.050472, 0.000000, -0.057140, 1.000000">
+            <Frame Name="Sun01" Matrix="0.810595, -0.585607, -0.000000, 0.000000, 0.523143, 0.724132, -0.449394, 0.000000, 0.263169, 0.364277, 0.893333, -0.000000, -16.527485, -22.877266, -56.103031, 1.000000">
+                <DirectionalLight Name="Sun01Shape" Color="1.000000, 0.882353, 0.882353, 0.882353" Direction="0.000000, 0.000000, 1.000000" />
+            </Frame>
+        </Frame>
+        <Frame Name="doors" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape10">
+                <AxisAlignedBoxBound Center="0.000000, 1.788863, -0.000417" Extents="1.240000, 1.788864, 7.582916" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_vrata_kock" MaterialName="sp_00_vrata_kock" />
+                <SubsetMaterialMapping SubsetName="subset1_sp_00_vrata_krug" MaterialName="sp_00_vrata_krug" />
+            </Model>
+        </Frame>
+        <Frame Name="floors" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape11">
+                <AxisAlignedBoxBound Center="0.000000, 4.580000, 0.000000" Extents="17.410000, 5.580000, 7.800000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_pod" MaterialName="sp_00_pod" />
+            </Model>
+        </Frame>
+        <Frame Name="holes" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape12">
+                <AxisAlignedBoxBound Center="-1.121250, 11.498751, 0.000000" Extents="10.458750, 0.538750, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stup" MaterialName="sp_01_stup" />
+            </Model>
+        </Frame>
+        <Frame Name="object19" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape13">
+                <AxisAlignedBoxBound Center="0.000000, 7.840000, 0.000000" Extents="11.672000, 0.190000, 3.272000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali4" MaterialName="sp_00_luk_mali4" />
+            </Model>
+        </Frame>
+        <Frame Name="object21" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape14">
+                <AxisAlignedBoxBound Center="0.000000, 6.300000, 0.000000" Extents="11.580000, 3.700000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_svod1" MaterialName="sp_00_svod1" />
+            </Model>
+        </Frame>
+        <Frame Name="object23" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape15">
+                <AxisAlignedBoxBound Center="0.000000, 10.595000, 0.000000" Extents="11.680000, 4.965000, 3.280000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_vijenac" MaterialName="sp_vijenac" />
+            </Model>
+        </Frame>
+        <Frame Name="object27" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape16">
+                <AxisAlignedBoxBound Center="0.000000, 7.840000, 0.000000" Extents="7.022000, 0.190000, 3.272000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali5" MaterialName="sp_00_luk_mali5" />
+            </Model>
+        </Frame>
+        <Frame Name="object28" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape17">
+                <AxisAlignedBoxBound Center="0.000000, 5.869999, 0.000000" Extents="7.010000, 0.080000, 3.260000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stub_baza" MaterialName="sp_01_stub_baza" />
+            </Model>
+        </Frame>
+        <Frame Name="object3" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape18">
+                <AxisAlignedBoxBound Center="0.000000, 5.869999, 0.000000" Extents="11.555667, 0.080000, 3.155668" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stup_baza" MaterialName="sp_01_stup_baza" />
+            </Model>
+        </Frame>
+        <Frame Name="object31" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape19">
+                <AxisAlignedBoxBound Center="0.000000, 5.869999, 0.000000" Extents="11.660000, 0.080000, 3.260000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stub_baza" MaterialName="sp_01_stub_baza" />
+            </Model>
+        </Frame>
+        <Frame Name="object32" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape20">
+                <AxisAlignedBoxBound Center="-0.000400, 5.135000, 0.000000" Extents="16.210400, 2.895000, 7.220000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_svod_kapitel" MaterialName="sp_svod_kapitel" />
+            </Model>
+        </Frame>
+        <Frame Name="object4" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape21">
+                <AxisAlignedBoxBound Center="0.000000, 7.840000, 0.000000" Extents="11.578345, 0.190000, 3.178345" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_luk_mali6" MaterialName="sp_00_luk_mali6" />
+            </Model>
+        </Frame>
+        <Frame Name="object5" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape22">
+                <AxisAlignedBoxBound Center="0.000000, 2.420000, 0.000000" Extents="7.054000, 0.180000, 3.304000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_svod_kapitel1" MaterialName="sp_svod_kapitel1" />
+            </Model>
+        </Frame>
+        <Frame Name="object6" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape23">
+                <AxisAlignedBoxBound Center="0.000000, 2.420000, 0.000000" Extents="11.704000, 0.180000, 3.304000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_svod_kapitel2" MaterialName="sp_svod_kapitel2" />
+            </Model>
+        </Frame>
+        <Frame Name="outside01" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Frame Name="polySurface1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape35">
+                    <AxisAlignedBoxBound Center="0.000000, 7.280000, 0.000000" Extents="17.410000, 8.280001, 7.800001" />
+                    <SubsetMaterialMapping SubsetName="subset0_phong1" MaterialName="phong1" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface2" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape36">
+                    <AxisAlignedBoxBound Center="0.000401, 15.000000, 0.000000" Extents="16.210400, 0.000000, 7.200000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_zid_vani" MaterialName="sp_zid_vani" />
+                </Model>
+            </Frame>
+        </Frame>
+        <Frame Name="parapet" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Frame Name="polySurface3" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape37">
+                    <AxisAlignedBoxBound Center="8.799999, 10.960000, -2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface4" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape38">
+                    <AxisAlignedBoxBound Center="4.400000, 10.960000, -2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface5" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape39">
+                    <AxisAlignedBoxBound Center="-8.799999, 10.960000, -2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface6" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape40">
+                    <AxisAlignedBoxBound Center="-4.400000, 10.960000, -2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface7" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape41">
+                    <AxisAlignedBoxBound Center="8.799999, 10.960000, 2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface8" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape42">
+                    <AxisAlignedBoxBound Center="4.400000, 10.960000, 2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface9" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape43">
+                    <AxisAlignedBoxBound Center="-8.799999, 10.960000, 2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface10" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape44">
+                    <AxisAlignedBoxBound Center="-4.400000, 10.960000, 2.850000" Extents="0.485000, 0.000000, 0.330000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface11" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape45">
+                    <AxisAlignedBoxBound Center="-11.250000, 10.960000, -0.000001" Extents="0.330000, 0.000000, 0.485000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface12" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape46">
+                    <AxisAlignedBoxBound Center="0.000000, 5.790000, 0.000000" Extents="11.580000, 0.000000, 3.180000" />
+                    <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a4" MaterialName="sp_01_luk_a4" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface13" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape47">
+                    <AxisAlignedBoxBound Center="0.000000, 15.560000, 0.000000" Extents="11.580000, 0.000000, 3.180000" />
+                    <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+                </Model>
+            </Frame>
+        </Frame>
+        <Frame Name="pillar_corners" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape26">
+                <AxisAlignedBoxBound Center="0.000000, 6.799999, 0.000000" Extents="11.580000, 0.850000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stub_kut" MaterialName="sp_01_stub_kut" />
+            </Model>
+        </Frame>
+        <Frame Name="pillar_floor" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape27">
+                <AxisAlignedBoxBound Center="0.000000, 1.120000, 0.000000" Extents="6.930000, 1.120000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_stup" MaterialName="sp_00_stup" />
+            </Model>
+        </Frame>
+        <Frame Name="pillar_quader" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape28">
+                <AxisAlignedBoxBound Center="0.000000, 6.799999, 0.000000" Extents="6.930000, 0.850000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stub" MaterialName="sp_01_stub" />
+            </Model>
+        </Frame>
+        <Frame Name="pillar_round" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape29">
+                <AxisAlignedBoxBound Center="0.000000, 6.799999, 0.000000" Extents="11.460000, 0.850000, 3.060000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_stup1" MaterialName="sp_01_stup1" />
+            </Model>
+        </Frame>
+        <Frame Name="puillar_floor_corner" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape30">
+                <AxisAlignedBoxBound Center="0.000000, 1.300000, 0.000000" Extents="11.704000, 1.300000, 3.304000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_stup1" MaterialName="sp_00_stup1" />
+            </Model>
+        </Frame>
+        <Frame Name="relief" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape31">
+                <AxisAlignedBoxBound Center="10.920000, 12.410000, 0.000000" Extents="0.000000, 1.450000, 1.780000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_02_reljef" MaterialName="sp_02_reljef" />
+            </Model>
+        </Frame>
+        <Frame Name="round_holes" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape32">
+                <AxisAlignedBoxBound Center="-2.230000, 14.790000, 0.000000" Extents="9.350000, 0.340000, 3.180000" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_01_luk_a5" MaterialName="sp_01_luk_a5" />
+            </Model>
+        </Frame>
+        <Frame Name="walls" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape33">
+                <AxisAlignedBoxBound Center="0.180850, 7.780000, -0.000297" Extents="16.391651, 7.780000, 7.220297" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_zid" MaterialName="sp_00_zid" />
+                <SubsetMaterialMapping SubsetName="subset1_sp_00_prozor" MaterialName="sp_00_prozor" />
+                <SubsetMaterialMapping SubsetName="subset2_sp_00_vrata_krug1" MaterialName="sp_00_vrata_krug1" />
+            </Model>
+        </Frame>
+        <Frame Name="windows" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.007240, 0.093312, -0.001490, 1.000000">
+            <Model Mesh="polySurfaceShape34">
+                <AxisAlignedBoxBound Center="0.000000, 2.418995, -7.340019" Extents="5.330000, 1.038995, 0.124981" />
+                <SubsetMaterialMapping SubsetName="subset0_sp_00_prozor1" MaterialName="sp_00_prozor1" />
+            </Model>
+        </Frame>
+        <Frame Name="pPlane2" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="pPlaneShape2">
+                <AxisAlignedBoxBound Center="0.000000, 15.000000, 0.000000" Extents="48.000000, 0.000000, 32.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_phong1" MaterialName="phong1" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<ItemGroup Label="ProjectConfigurations">
+<ProjectConfiguration Include="CodeAnalysis|Xbox 360">
+<Configuration>CodeAnalysis</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+<ProjectConfiguration Include="Debug|Xbox 360">
+<Configuration>Debug</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+<ProjectConfiguration Include="Profile_FastCap|Xbox 360">
+<Configuration>Profile_FastCap</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+<ProjectConfiguration Include="Profile|Xbox 360">
+<Configuration>Profile</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+<ProjectConfiguration Include="Release_LTCG|Xbox 360">
+<Configuration>Release_LTCG</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+<ProjectConfiguration Include="Release|Xbox 360">
+<Configuration>Release</Configuration>
+<Platform>Xbox 360</Platform>
+</ProjectConfiguration>
+</ItemGroup>
+<PropertyGroup Label="Globals">
+<ProjectName>DepthVisualizer</ProjectName>
+<ProjectGuid>{652C7D60-BC02-4E09-96DD-930012345678}</ProjectGuid>
+<RootNamespace>DepthVisualizer</RootNamespace>
+<Keyword>Win32Proj</Keyword>
+</PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" Label="Configuration">
+<ConfigurationType>Application</ConfigurationType>
+<WholeProgramOptimization>true</WholeProgramOptimization>
+<CharacterSet>MultiByte</CharacterSet>
+<UseOfAtl>false</UseOfAtl>
+</PropertyGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+<ImportGroup Label="ExtensionSettings" />
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" Label="PropertySheets">
+<Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+</ImportGroup>
+<PropertyGroup Label="UserMacros" />
+<PropertyGroup>
+<_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">Debug\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">Debug\</IntDir>
+<LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">true</LinkIncremental>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">CodeAnalysis\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">CodeAnalysis\</IntDir>
+<LinkIncremental Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">true</LinkIncremental>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">Profile\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">Profile\</IntDir>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">Profile_FastCap\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">Profile_FastCap\</IntDir>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">Release\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">Release\</IntDir>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<OutDir Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">Release_LTCG\</OutDir>
+<IntDir Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">Release_LTCG\</IntDir>
+<RemoteRoot Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">xe:\Samples\$(ProjectName)</RemoteRoot>
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'" />
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'" />
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'" />
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'" />
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'" />
+<CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">AllRules.ruleset</CodeAnalysisRuleSet>
+<CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" />
+<CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'" />
+</PropertyGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Disabled</Optimization>
+<RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>_DEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+<CallAttributedProfiling>Disabled</CallAttributedProfiling>
+</ClCompile>
+<Link>
+<AdditionalOptions> %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapid.lib;std.lib;d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;xapilibd.lib;xaudiod2.lib;x3daudiod.lib;xmcored.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='CodeAnalysis|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Disabled</Optimization>
+<RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP /analyze:stacksize32768  %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>_DEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+<CallAttributedProfiling>Disabled</CallAttributedProfiling>
+<PREfast>AnalyzeOnly</PREfast>
+</ClCompile>
+<Link>
+<AdditionalOptions> %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapid.lib;std.lib;d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;xapilibd.lib;xaudiod2.lib;x3daudiod.lib;xmcored.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Full</Optimization>
+<FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+<StringPooling>true</StringPooling>
+<InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+<FunctionLevelLinking>true</FunctionLevelLinking>
+<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>NDEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;PROFILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+<CallAttributedProfiling>Disabled</CallAttributedProfiling>
+</ClCompile>
+<Link>
+<AdditionalOptions>/ignore:4089  %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapi.lib;st.lib;d3d9i.lib;d3dx9i.lib;xgraphics.lib;xapilibi.lib;xaudio2.lib;x3daudioi.lib;xmcorei.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<IgnoreSpecificDefaultLibraries>xapilib.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+<OptimizeReferences>true</OptimizeReferences>
+<EnableCOMDATFolding>false</EnableCOMDATFolding>
+<SetChecksum>true</SetChecksum>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile_FastCap|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Full</Optimization>
+<FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+<StringPooling>true</StringPooling>
+<InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+<FunctionLevelLinking>true</FunctionLevelLinking>
+<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>NDEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;PROFILE;FASTCAP;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+<CallAttributedProfiling>Fastcap</CallAttributedProfiling>
+</ClCompile>
+<Link>
+<AdditionalOptions>/ignore:4089  %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapi.lib;st.lib;d3d9i.lib;d3dx9i.lib;xgraphics.lib;xapilibi.lib;xaudio2.lib;x3daudioi.lib;xmcorei.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+<OptimizeReferences>true</OptimizeReferences>
+<EnableCOMDATFolding>false</EnableCOMDATFolding>
+<SetChecksum>true</SetChecksum>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Full</Optimization>
+<FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+<StringPooling>true</StringPooling>
+<InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+<FunctionLevelLinking>true</FunctionLevelLinking>
+<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>NDEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+</ClCompile>
+<Link>
+<AdditionalOptions>/ignore:4089  %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapi.lib;st.lib;d3d9.lib;d3dx9.lib;xgraphics.lib;xapilib.lib;xaudio2.lib;x3daudio.lib;xmcore.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+<OptimizeReferences>true</OptimizeReferences>
+<EnableCOMDATFolding>true</EnableCOMDATFolding>
+<SetChecksum>true</SetChecksum>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_LTCG|Xbox 360'">
+<ClCompile>
+<WarningLevel>Level4</WarningLevel>
+<Optimization>Full</Optimization>
+<FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+<StringPooling>true</StringPooling>
+<InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+<FunctionLevelLinking>true</FunctionLevelLinking>
+<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+<OpenMPSupport>FALSE</OpenMPSupport>
+<IntrinsicFunctions>true</IntrinsicFunctions>
+<ExceptionHandling>false</ExceptionHandling>
+<AdditionalIncludeDirectories>..\..\Common;..\..\..\Modules;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+<AdditionalOptions>/MP %(AdditionalOptions)</AdditionalOptions>
+<PreprocessorDefinitions>NDEBUG;_XBOX;XBOX;XBOX_SAMPLE;_XBOX_CRT_DEPRECATE_INSECURE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+<DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+<ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+<RuntimeTypeInfo>false</RuntimeTypeInfo>
+<BufferSecurityCheck>false</BufferSecurityCheck>
+<AssemblerOutput>NoListing</AssemblerOutput>
+<AnalyzeStalls>false</AnalyzeStalls>
+<WholeProgramOptimization>true</WholeProgramOptimization>
+</ClCompile>
+<Link>
+<AdditionalOptions>/ignore:4089  %(AdditionalOptions)</AdditionalOptions>
+<AdditionalDependencies>nuiapi.lib;st.lib;d3d9ltcg.lib;d3dx9.lib;xgraphics.lib;xapilib.lib;xaudio2.lib;x3daudioltcg.lib;xmcoreltcg.lib;xboxkrnl.lib;xbdm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+<GenerateDebugInformation>true</GenerateDebugInformation>
+<OptimizeReferences>true</OptimizeReferences>
+<EnableCOMDATFolding>true</EnableCOMDATFolding>
+<SetChecksum>true</SetChecksum>
+<LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+</Link>
+<PreBuildEvent>
+<Command></Command>
+</PreBuildEvent>
+<PostBuildEvent>
+<Command></Command>
+</PostBuildEvent>
+<ImageXex>
+<ConfigurationFile></ConfigurationFile>
+<AdditionalSections></AdditionalSections>
+</ImageXex>
+<Deploy>
+<DeploymentType>EmulateDvd</DeploymentType>
+<DvdEmulationType>ZeroSeekTimes</DvdEmulationType>
+<DeploymentFiles>$(RemoteRoot)=$(ImagePath);$(RemoteRoot)\media=$(OutDir)media;$(RemoteRoot)=$(XEDK)\Redist\xbox\NaturalInput\Databases</DeploymentFiles>
+</Deploy>
+</ItemDefinitionGroup>
+<ItemGroup>
+      <ClCompile Include=".\DepthVisualizer.cpp" />
+  </ItemGroup>
+<ItemGroup>
+<CustomBuild Include="..\..\Media\Fonts\Arial_16.rdf">
+<Message>Create a bundled resource file from  %(FullPath)</Message>
+<Command>bundler "%(FullPath)" -o "$(OutDir)Media\Fonts\Arial_16.xpr"</Command>
+<Outputs>$(OutDir)Media\Fonts\Arial_16.xpr</Outputs>
+</CustomBuild>
+<CustomBuild Include="..\..\Media\Help\Help.rdf">
+<Message>Create a bundled resource file from  %(FullPath)</Message>
+<Command>bundler "%(FullPath)" -o "$(OutDir)Media\Help\Help.xpr"</Command>
+<Outputs>$(OutDir)Media\Help\Help.xpr</Outputs>
+</CustomBuild>
+</ItemGroup>
+<ItemGroup>
+</ItemGroup>
+<ItemGroup>
+<CustomBuild Include="..\..\Media\Shaders\DepthVisualizer.hlsl">
+<Command>fxc.exe "%(FullPath)" /nologo /Zi /Tvs_3_0 /EScreenSpaceShaderVS /DEntryPoint_ScreenSpaceShaderVS /XZi /XFd"$(OutDir)Media\Shaders\ScreenSpaceShaderVS.updb" /Fc "$(OutDir)Media\Shaders\ScreenSpaceShader.vsm" /Fo"$(OutDir)Media\Shaders\ScreenSpaceShader.xvu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /ESolidColorPS /DEntryPoint_SolidColorPS /XZi /XFd"$(OutDir)Media\Shaders\SolidColorPS.updb" /Fc "$(OutDir)Media\Shaders\SolidColor.psm" /Fo"$(OutDir)Media\Shaders\SolidColor.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EDepthThumbnailPS /DEntryPoint_DepthThumbnailPS /XZi /XFd"$(OutDir)Media\Shaders\DepthThumbnailPS.updb" /Fc "$(OutDir)Media\Shaders\DepthThumbnail.psm" /Fo"$(OutDir)Media\Shaders\DepthThumbnail.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /ECopySignedToBiasPS /DEntryPoint_CopySignedToBiasPS /XZi /XFd"$(OutDir)Media\Shaders\CopySignedToBiasPS.updb" /Fc "$(OutDir)Media\Shaders\CopySignedToBias.psm" /Fo"$(OutDir)Media\Shaders\CopySignedToBias.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=0.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurDepthHorizontalPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurDepthHorizontal.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurDepthHorizontal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=0.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurDepthVerticalPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurDepthVertical.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurDepthVertical.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=-1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalNWPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalNW.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalNW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalSWPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalSW.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalSW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=0.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterDepth1DHorizontalPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterDepth1DHorizontal.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterDepth1DHorizontal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=0.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterDepth1DVerticalPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterDepth1DVertical.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterDepth1DVertical.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=-1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalNWPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalNW.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalNW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalSWPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalSW.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalSW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_iHalfWidth=2 /Dg_iNumChannels=1 /Dg_bSigned=false /EBilateralFilter2DPS /DEntryPoint_BilateralFilter2DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterDepth2DPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterDepth2D.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterDepth2D.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=0.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurNormalHorizontalPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurNormalHorizontal.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurNormalHorizontal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=0.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurNormalVerticalPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurNormalVertical.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurNormalVertical.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=-1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalNWPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalNW.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalNW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EDirectionalBlurPS /DEntryPoint_DirectionalBlurPS /XZi /XFd"$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalSWPS.updb" /Fc "$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalSW.psm" /Fo"$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalSW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=0.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterNormal1DHorizontalPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterNormal1DHorizontal.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterNormal1DHorizontal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=0.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterNormal1DVerticalPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterNormal1DVertical.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterNormal1DVertical.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=-1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalNWPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalNW.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalNW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_fOffsetX=1.0f /Dg_fOffsetY=1.0f /Dg_iHalfWidth=2 /Dg_iNumChannels=3 /Dg_bSigned=true /EBilateralFilter1DPS /DEntryPoint_BilateralFilter1DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalSWPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalSW.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalSW.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_iHalfWidth=1 /Dg_iNumChannels=3 /Dg_bSigned=true /EBilateralFilter2DPS /DEntryPoint_BilateralFilter2DPS /XZi /XFd"$(OutDir)Media\Shaders\BilateralFilterNormal2DPS.updb" /Fc "$(OutDir)Media\Shaders\BilateralFilterNormal2D.psm" /Fo"$(OutDir)Media\Shaders\BilateralFilterNormal2D.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tvs_3_0 /EIRShadowGenerateVS /DEntryPoint_IRShadowGenerateVS /XZi /XFd"$(OutDir)Media\Shaders\IRShadowGenerateVS.updb" /Fc "$(OutDir)Media\Shaders\IRShadowGenerate.vsm" /Fo"$(OutDir)Media\Shaders\IRShadowGenerate.xvu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EIRShadowApplyPS /DEntryPoint_IRShadowApplyPS /XZi /XFd"$(OutDir)Media\Shaders\IRShadowApplyPS.updb" /Fc "$(OutDir)Media\Shaders\IRShadowApply.psm" /Fo"$(OutDir)Media\Shaders\IRShadowApply.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_bHolesOrIslands=true /EDownfillSmallHolesPS /DEntryPoint_DownfillSmallHolesPS /XZi /XFd"$(OutDir)Media\Shaders\DownfillSmallHolesPS.updb" /Fc "$(OutDir)Media\Shaders\DownfillSmallHoles.psm" /Fo"$(OutDir)Media\Shaders\DownfillSmallHoles.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_bHolesOrIslands=true /EUpfillSmallHolesPS /DEntryPoint_UpfillSmallHolesPS /XZi /XFd"$(OutDir)Media\Shaders\UpfillSmallHolesPS.updb" /Fc "$(OutDir)Media\Shaders\UpfillSmallHoles.psm" /Fo"$(OutDir)Media\Shaders\UpfillSmallHoles.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_bHolesOrIslands=false /EDownfillSmallHolesPS /DEntryPoint_DownfillSmallHolesPS /XZi /XFd"$(OutDir)Media\Shaders\DownfillSmallIslandsPS.updb" /Fc "$(OutDir)Media\Shaders\DownfillSmallIslands.psm" /Fo"$(OutDir)Media\Shaders\DownfillSmallIslands.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /Dg_bHolesOrIslands=false /EUpfillSmallHolesPS /DEntryPoint_UpfillSmallHolesPS /XZi /XFd"$(OutDir)Media\Shaders\UpfillSmallIslandsPS.updb" /Fc "$(OutDir)Media\Shaders\UpfillSmallIslands.psm" /Fo"$(OutDir)Media\Shaders\UpfillSmallIslands.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EDownsampleDepthPS /DEntryPoint_DownsampleDepthPS /XZi /XFd"$(OutDir)Media\Shaders\DownsampleDepthPS.updb" /Fc "$(OutDir)Media\Shaders\DownsampleDepth.psm" /Fo"$(OutDir)Media\Shaders\DownsampleDepth.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EShiftDepthPS /DEntryPoint_ShiftDepthPS /XZi /XFd"$(OutDir)Media\Shaders\ShiftDepthPS.updb" /Fc "$(OutDir)Media\Shaders\ShiftDepth.psm" /Fo"$(OutDir)Media\Shaders\ShiftDepth.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EUpfillDepthPS /DEntryPoint_UpfillDepthPS /XZi /XFd"$(OutDir)Media\Shaders\UpfillDepthPS.updb" /Fc "$(OutDir)Media\Shaders\UpfillDepth.psm" /Fo"$(OutDir)Media\Shaders\UpfillDepth.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EDownsampleNormalPS /DEntryPoint_DownsampleNormalPS /XZi /XFd"$(OutDir)Media\Shaders\DownsampleNormalPS.updb" /Fc "$(OutDir)Media\Shaders\DownsampleNormal.psm" /Fo"$(OutDir)Media\Shaders\DownsampleNormal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EDepthToNormalPS /DEntryPoint_DepthToNormalPS /XZi /XFd"$(OutDir)Media\Shaders\DepthToNormalPS.updb" /Fc "$(OutDir)Media\Shaders\DepthToNormal.psm" /Fo"$(OutDir)Media\Shaders\DepthToNormal.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /EDepthMapVisualizePS /DEntryPoint_DepthMapVisualizePS /XZi /XFd"$(OutDir)Media\Shaders\DepthMapVisualizePS.updb" /Fc "$(OutDir)Media\Shaders\DepthMapVisualize.psm" /Fo"$(OutDir)Media\Shaders\DepthMapVisualize.xpu"
+fxc.exe "%(FullPath)" /nologo /Zi /Tps_3_0 /ESyntheticPlanePS /DEntryPoint_SyntheticPlanePS /XZi /XFd"$(OutDir)Media\Shaders\SyntheticPlanePS.updb" /Fc "$(OutDir)Media\Shaders\SyntheticPlane.psm" /Fo"$(OutDir)Media\Shaders\SyntheticPlane.xpu"
+</Command>
+<Message>Compile shaders in %(FullPath)</Message>
+<Outputs>$(OutDir)Media\Shaders\ScreenSpaceShader.xvu;$(OutDir)Media\Shaders\SolidColor.xpu;$(OutDir)Media\Shaders\DepthThumbnail.xpu;$(OutDir)Media\Shaders\CopySignedToBias.xpu;$(OutDir)Media\Shaders\DirectionalBlurDepthHorizontal.xpu;$(OutDir)Media\Shaders\DirectionalBlurDepthVertical.xpu;$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalNW.xpu;$(OutDir)Media\Shaders\DirectionalBlurDepthDiagonalSW.xpu;$(OutDir)Media\Shaders\BilateralFilterDepth1DHorizontal.xpu;$(OutDir)Media\Shaders\BilateralFilterDepth1DVertical.xpu;$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalNW.xpu;$(OutDir)Media\Shaders\BilateralFilterDepth1DDiagonalSW.xpu;$(OutDir)Media\Shaders\BilateralFilterDepth2D.xpu;$(OutDir)Media\Shaders\DirectionalBlurNormalHorizontal.xpu;$(OutDir)Media\Shaders\DirectionalBlurNormalVertical.xpu;$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalNW.xpu;$(OutDir)Media\Shaders\DirectionalBlurNormalDiagonalSW.xpu;$(OutDir)Media\Shaders\BilateralFilterNormal1DHorizontal.xpu;$(OutDir)Media\Shaders\BilateralFilterNormal1DVertical.xpu;$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalNW.xpu;$(OutDir)Media\Shaders\BilateralFilterNormal1DDiagonalSW.xpu;$(OutDir)Media\Shaders\BilateralFilterNormal2D.xpu;$(OutDir)Media\Shaders\IRShadowGenerate.xvu;$(OutDir)Media\Shaders\IRShadowApply.xpu;$(OutDir)Media\Shaders\DownfillSmallHoles.xpu;$(OutDir)Media\Shaders\UpfillSmallHoles.xpu;$(OutDir)Media\Shaders\DownfillSmallIslands.xpu;$(OutDir)Media\Shaders\UpfillSmallIslands.xpu;$(OutDir)Media\Shaders\DownsampleDepth.xpu;$(OutDir)Media\Shaders\ShiftDepth.xpu;$(OutDir)Media\Shaders\UpfillDepth.xpu;$(OutDir)Media\Shaders\DownsampleNormal.xpu;$(OutDir)Media\Shaders\DepthToNormal.xpu;$(OutDir)Media\Shaders\DepthMapVisualize.xpu;$(OutDir)Media\Shaders\SyntheticPlane.xpu;</Outputs>
+</CustomBuild>
+</ItemGroup>
+<ItemGroup>
+<ProjectReference Include="..\..\Common\AtgFramework2010.vcxproj">
+<Project>{91d208a6-9936-47fd-9659-67205c3eb0ab}</Project>
+<ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+</ProjectReference>
+</ItemGroup>
+<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+<ImportGroup Label="ExtensionTargets" />
+</Project>

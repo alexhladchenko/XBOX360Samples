@@ -1,0 +1,33 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="achievement01.png" Rights="Sample Code"/>
+    <File Name="achievement02.png" Rights="Sample Code"/>
+    <File Name="achievement03.png" Rights="Sample Code"/>
+    <File Name="achievement04.png" Rights="Sample Code"/>
+    <File Name="achievement05.png" Rights="Sample Code"/>
+    <File Name="achievement06.png" Rights="Sample Code"/>
+    <File Name="achievement07.png" Rights="Sample Code"/>
+    <File Name="achievement08.png" Rights="Sample Code"/>
+    <File Name="achievement09.png" Rights="Sample Code"/>
+    <File Name="achievement10.png" Rights="Sample Code"/>
+    <File Name="achievement11.png" Rights="Sample Code"/>
+    <File Name="achievement12.png" Rights="Sample Code"/>
+    <File Name="ArcadeSample.xlast" Rights="Sample Code"/>
+    <File Name="MarketplaceBanner.png" Rights="Sample Code"/>
+    <File Name="Rating_CERO_A.png" Rights="Sample Code"/>
+    <File Name="Rating_ESRB_E.png" Rights="Sample Code"/>
+    <File Name="Rating_KMRB_A.png" Rights="Sample Code"/>
+    <File Name="Rating_OFLC_AU_A.png" Rights="Sample Code"/>
+    <File Name="Rating_PEGI_3P.png" Rights="Sample Code"/>
+    <File Name="Rating_PEGI_4P.png" Rights="Sample Code"/>
+    <File Name="Rating_USK_A.png" Rights="Sample Code"/>
+    <File Name="TitleIcon.png" Rights="Sample Code"/>
+</Rights>

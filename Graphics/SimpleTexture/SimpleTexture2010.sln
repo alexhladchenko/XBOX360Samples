@@ -1,0 +1,81 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SimpleTextureBuilder", "SimpleTextureBuilder\SimpleTextureBuilder2010.vcxproj", "{0614F8D2-104A-420B-BAF6-F070940EAA5A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "TextureLoadDemo", "TextureLoadDemo\TextureLoadDemo2010.vcxproj", "{FB55A552-9B90-49B5-9163-B05191536FD9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Mixed Platforms = Debug|Mixed Platforms
+		Debug|Win32 = Debug|Win32
+		Debug|Xbox 360 = Debug|Xbox 360
+		Profile_FastCap|Mixed Platforms = Profile_FastCap|Mixed Platforms
+		Profile_FastCap|Win32 = Profile_FastCap|Win32
+		Profile_FastCap|Xbox 360 = Profile_FastCap|Xbox 360
+		Profile|Mixed Platforms = Profile|Mixed Platforms
+		Profile|Win32 = Profile|Win32
+		Profile|Xbox 360 = Profile|Xbox 360
+		Release_LTCG|Mixed Platforms = Release_LTCG|Mixed Platforms
+		Release_LTCG|Win32 = Release_LTCG|Win32
+		Release_LTCG|Xbox 360 = Release_LTCG|Xbox 360
+		Release|Mixed Platforms = Release|Mixed Platforms
+		Release|Win32 = Release|Win32
+		Release|Xbox 360 = Release|Xbox 360
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Debug|Mixed Platforms.ActiveCfg = Debug|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Debug|Mixed Platforms.Build.0 = Debug|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Debug|Win32.ActiveCfg = Debug|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Debug|Win32.Build.0 = Debug|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Debug|Xbox 360.ActiveCfg = Debug|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile_FastCap|Mixed Platforms.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile_FastCap|Mixed Platforms.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile_FastCap|Win32.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile_FastCap|Win32.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile_FastCap|Xbox 360.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile|Mixed Platforms.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile|Mixed Platforms.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile|Win32.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile|Win32.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Profile|Xbox 360.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release_LTCG|Mixed Platforms.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release_LTCG|Mixed Platforms.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release_LTCG|Win32.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release_LTCG|Win32.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release_LTCG|Xbox 360.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release|Mixed Platforms.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release|Mixed Platforms.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release|Win32.ActiveCfg = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release|Win32.Build.0 = Release|Win32
+		{0614F8D2-104A-420B-BAF6-F070940EAA5A}.Release|Xbox 360.ActiveCfg = Release|Win32
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Debug|Mixed Platforms.ActiveCfg = Debug|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Debug|Mixed Platforms.Build.0 = Debug|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Debug|Win32.ActiveCfg = Debug|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Debug|Xbox 360.ActiveCfg = Debug|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Debug|Xbox 360.Build.0 = Debug|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile_FastCap|Mixed Platforms.ActiveCfg = Profile_FastCap|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile_FastCap|Mixed Platforms.Build.0 = Profile_FastCap|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile_FastCap|Win32.ActiveCfg = Profile_FastCap|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile_FastCap|Xbox 360.ActiveCfg = Profile_FastCap|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile_FastCap|Xbox 360.Build.0 = Profile_FastCap|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile|Mixed Platforms.ActiveCfg = Profile|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile|Mixed Platforms.Build.0 = Profile|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile|Win32.ActiveCfg = Profile|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile|Xbox 360.ActiveCfg = Profile|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Profile|Xbox 360.Build.0 = Profile|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release_LTCG|Mixed Platforms.ActiveCfg = Release_LTCG|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release_LTCG|Mixed Platforms.Build.0 = Release_LTCG|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release_LTCG|Win32.ActiveCfg = Release_LTCG|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release_LTCG|Xbox 360.ActiveCfg = Release_LTCG|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release_LTCG|Xbox 360.Build.0 = Release_LTCG|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release|Mixed Platforms.ActiveCfg = Release|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release|Mixed Platforms.Build.0 = Release|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release|Win32.ActiveCfg = Release|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release|Xbox 360.ActiveCfg = Release|Xbox 360
+		{FB55A552-9B90-49B5-9163-B05191536FD9}.Release|Xbox 360.Build.0 = Release|Xbox 360
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>RecordCommandBuffer</ProjectName>
+    <ProjectGuid>{0D732EC4-8941-484F-9066-0612C2F46080}</ProjectGuid>
+    <RootNamespace>RecordCommandBuffer</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(Configuration)_2005\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(Configuration)_2005\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(Configuration)_2005\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(Configuration)_2005\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(XEDK)\include;$(XEDK)\include\win32;..\..\Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;_PC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level4</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>d3d9d.lib;d3dx9d.lib;xgraphicsd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)RecordCommandBuffer.exe</OutputFile>
+      <AdditionalLibraryDirectories>$(XEDK)\lib\win32\vs2010;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <DelayLoadDLLs>%(DelayLoadDLLs)</DelayLoadDLLs>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)RecordCommandBuffer.pdb</ProgramDatabaseFile>
+      <SubSystem>Console</SubSystem>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(XEDK)\include;$(XEDK)\include\win32;..\..\Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;_PC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level4</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>d3d9.lib;d3dx9.lib;xgraphics.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)RecordCommandBuffer.exe</OutputFile>
+      <AdditionalLibraryDirectories>$(XEDK)\lib\win32\vs2010;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <DelayLoadDLLs>%(DelayLoadDLLs)</DelayLoadDLLs>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="CommandBufferFile.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RecordCommandBuffer.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="..\..\Media\Shaders\AdvancedCommandBuffers.hlsl">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /EVSBackground /DEntryPoint_VSBackground /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_VSBackground.updb" /Fo"$(ProjectDir)\Media\Shaders\VSBackground.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /EVSQuery /DEntryPoint_VSQuery /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_VSQuery.updb" /Fo"$(ProjectDir)\Media\Shaders\VSQuery.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tps_3_0 /EPSBackground /DEntryPoint_PSBackground /XZi /XFd"$(OutDir)PS_%(Filename)_PSBackground.updb" /Fo"$(ProjectDir)\Media\Shaders\PSBackground.xpu"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\Media\Shaders\VSBackground.xvu;$(ProjectDir)\Media\Shaders\VSQuery.xvu;$(ProjectDir)\Media\Shaders\PSBackground.xpu;%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /EVSBackground /DEntryPoint_VSBackground /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_VSBackground.updb" /Fo"$(ProjectDir)\Media\Shaders\VSBackground.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /EVSQuery /DEntryPoint_VSQuery /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_VSQuery.updb" /Fo"$(ProjectDir)\Media\Shaders\VSQuery.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tps_3_0 /EPSBackground /DEntryPoint_PSBackground /XZi /XFd"$(OutDir)PS_%(Filename)_PSBackground.updb" /Fo"$(ProjectDir)\Media\Shaders\PSBackground.xpu"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\Media\Shaders\VSBackground.xvu;$(ProjectDir)\Media\Shaders\VSQuery.xvu;$(ProjectDir)\Media\Shaders\PSBackground.xpu;%(Outputs)</Outputs>
+    </CustomBuild>
+    <None Include="..\..\Media\Scenes\ConstructionSite.pmem">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </None>
+    <None Include="..\..\Media\Scenes\ConstructionSite.xatg">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </None>
+    <CustomBuild Include="..\..\Media\Scenes\ConstructionSite.xpr">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\textures\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\textures\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\textures\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\textures\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="..\..\Media\Shaders\SkinnedCharacter.hlsl">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /ESkinVSConstants /DEntryPoint_SkinVSConstants /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_SkinVSConstants.updb" /Fo"$(ProjectDir)\Media\Shaders\SkinVSConstants.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /ETransformVS /DEntryPoint_TransformVS /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_TransformVS.updb" /Fo"$(ProjectDir)\Media\Shaders\TransformVS.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tps_3_0 /ENormalMapPS /DEntryPoint_NormalMapPS /XZi /XFd"$(OutDir)VS_%(Filename)_NormalMapPS.updb" /Fo"$(ProjectDir)\Media\Shaders\NormalMapPS.xpu"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\Media\Shaders\SkinVSConstants.xvu;$(ProjectDir)\Media\Shaders\TransformVS.xvu;$(ProjectDir)\Media\Shaders\NormalMapPS.xpu;%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /ESkinVSConstants /DEntryPoint_SkinVSConstants /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_SkinVSConstants.updb" /Fo"$(ProjectDir)\Media\Shaders\SkinVSConstants.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tvs_3_0 /ETransformVS /DEntryPoint_TransformVS /XZi /XOautoz /XFd"$(OutDir)VS_%(Filename)_TransformVS.updb" /Fo"$(ProjectDir)\Media\Shaders\TransformVS.xvu"
+"$(XEDK)\bin\win32\fxc.exe" "%(FullPath)" /nologo /Tps_3_0 /ENormalMapPS /DEntryPoint_NormalMapPS /XZi /XFd"$(OutDir)VS_%(Filename)_NormalMapPS.updb" /Fo"$(ProjectDir)\Media\Shaders\NormalMapPS.xpu"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\Media\Shaders\SkinVSConstants.xvu;$(ProjectDir)\Media\Shaders\TransformVS.xvu;$(ProjectDir)\Media\Shaders\NormalMapPS.xpu;%(Outputs)</Outputs>
+    </CustomBuild>
+    <None Include="..\..\Media\Scenes\skinnedCharacter.pmem">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </None>
+    <None Include="..\..\Media\Scenes\skinnedCharacter.xatg">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\scenes\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\scenes\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </None>
+    <CustomBuild Include="..\..\Media\Scenes\skinnedCharacter.xpr">
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\textures\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(ProjectDir)\media\textures\%(Filename)%(Extension);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">copy "%(FullPath)" "$(ProjectDir)\media\textures\%(Filename)%(Extension)"
+</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)\media\textures\%(Filename)%(Extension);%(Outputs)</Outputs>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Common\AtgFrameworkWin322010.vcxproj">
+      <Project>{afb1ba2f-4069-4856-aced-9970622bd4af}</Project>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

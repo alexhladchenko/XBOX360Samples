@@ -1,0 +1,1715 @@
+<XFileATG Version="1.7">
+    <!-- Time: Wed Nov 24 12:46:09 2010 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.5.9 (DEBUG) -->
+    <!-- DCC: FBX SDK 7.1.0 -->
+    <!-- Stats: 34240 vertices, 58582 triangles, 12 materials, 66.987 seconds to parse scene. -->
+    <LoadHint MeshCount="13" MaterialCount="12" AnimationCount="1" FrameCount="83" />
+    <PhysicalMemoryFile BigEndian="1">scenes\conquistador.pmem</PhysicalMemoryFile>
+    <BundledResources>textures\conquistador.xpr</BundledResources>
+    <Mesh Name="Mesh_Moustache" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="1">
+                <E>Head</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="80316" Count="2231" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="80320" Size="22272" Count="11136" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Beard_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="11136" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Eyes" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="1">
+                <E>Head</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="102592" Size="31608" Count="878" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="134208" Size="9120" Count="4560" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Eyes_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="4560" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Head" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="5">
+                <E>Spine02</E>
+                <E>Spine03</E>
+                <E>Back</E>
+                <E>Neck</E>
+                <E>Head</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="143328" Size="76752" Count="2132" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="220096" Size="24228" Count="12114" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Head_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="12114" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Shirt" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="7">
+                <E>Back</E>
+                <E>Collar_L</E>
+                <E>Shoulder_L</E>
+                <E>Neck</E>
+                <E>Head</E>
+                <E>Collar_R</E>
+                <E>Shoulder_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="244352" Size="57312" Count="1592" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="301664" Size="17136" Count="8568" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Shirt_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="8568" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Armor" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="11">
+                <E>Pelvis</E>
+                <E>Spine01</E>
+                <E>Spine02</E>
+                <E>Spine03</E>
+                <E>Back</E>
+                <E>joint28</E>
+                <E>joint74</E>
+                <E>Hip_L</E>
+                <E>Knee_L</E>
+                <E>Hip_R</E>
+                <E>Knee_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="318816" Size="169380" Count="4705" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="488224" Size="31944" Count="15972" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Armor_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="15972" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_UpperArms" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="4">
+                <E>Collar_L</E>
+                <E>Shoulder_L</E>
+                <E>Collar_R</E>
+                <E>Shoulder_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="520192" Size="129312" Count="3592" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="649504" Size="39168" Count="19584" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_UpperArms_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="19584" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_LowerArms" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="14">
+                <E>Elbow_L</E>
+                <E>Wrist_L</E>
+                <E>joint10</E>
+                <E>joint14</E>
+                <E>joint18</E>
+                <E>joint22</E>
+                <E>joint28</E>
+                <E>Elbow_R</E>
+                <E>Wrist_R</E>
+                <E>joint56</E>
+                <E>joint60</E>
+                <E>joint64</E>
+                <E>joint68</E>
+                <E>joint74</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="688672" Size="119952" Count="3332" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="808640" Size="36864" Count="18432" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_LowerArms_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="18432" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_UpperLegs" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="3">
+                <E>Pelvis</E>
+                <E>Hip_L</E>
+                <E>Hip_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="845504" Size="120024" Count="3334" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="965536" Size="36864" Count="18432" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_UpperLegs_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="18432" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_LowerLegs" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="2">
+                <E>Knee_L</E>
+                <E>Knee_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1002400" Size="120096" Count="3336" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1122496" Size="36864" Count="18432" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_LowerLegs_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="18432" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Boots" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="10">
+                <E>Hip_L</E>
+                <E>Knee_L</E>
+                <E>Ankle_L</E>
+                <E>Foot_L</E>
+                <E>Toe_L</E>
+                <E>Hip_R</E>
+                <E>Knee_R</E>
+                <E>Ankle_R</E>
+                <E>Foot_R</E>
+                <E>Toe_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1159360" Size="105264" Count="2924" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1264640" Size="31368" Count="15684" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Boots_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="15684" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Pants" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="5">
+                <E>Pelvis</E>
+                <E>Spine01</E>
+                <E>Spine02</E>
+                <E>Hip_L</E>
+                <E>Hip_R</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1296032" Size="61416" Count="1706" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1357472" Size="18432" Count="9216" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Pants_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="9216" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Gloves" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="42">
+                <E>Elbow_L</E>
+                <E>Wrist_L</E>
+                <E>joint10</E>
+                <E>joint11</E>
+                <E>joint12</E>
+                <E>joint13</E>
+                <E>joint14</E>
+                <E>joint15</E>
+                <E>joint16</E>
+                <E>joint17</E>
+                <E>joint18</E>
+                <E>joint19</E>
+                <E>joint20</E>
+                <E>joint21</E>
+                <E>joint22</E>
+                <E>joint23</E>
+                <E>joint24</E>
+                <E>joint25</E>
+                <E>joint26</E>
+                <E>joint27</E>
+                <E>joint28</E>
+                <E>Elbow_R</E>
+                <E>Wrist_R</E>
+                <E>joint56</E>
+                <E>joint57</E>
+                <E>joint58</E>
+                <E>joint59</E>
+                <E>joint60</E>
+                <E>joint61</E>
+                <E>joint62</E>
+                <E>joint63</E>
+                <E>joint64</E>
+                <E>joint65</E>
+                <E>joint66</E>
+                <E>joint67</E>
+                <E>joint68</E>
+                <E>joint69</E>
+                <E>joint70</E>
+                <E>joint71</E>
+                <E>joint72</E>
+                <E>joint73</E>
+                <E>joint74</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1375904" Size="101232" Count="2812" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1477152" Size="28800" Count="14400" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Gloves_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="14400" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Beard" Skinned="TRUE">
+        <MeshTopology VertexBufferCount="1">
+            <InfluenceObjects Count="1">
+                <E>Head</E>
+            </InfluenceObjects>
+            <VertexBuffer Name="Default" Stream="0" Stride="36">
+                <VertexDecls Count="7">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="UBYTE4N" Usage="BLENDWEIGHT" />
+                    <VertexDecl Offset="16" Type="UBYTE4" Usage="BLENDINDICES" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="28" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="32" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="1505952" Size="59976" Count="1666" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1565952" Size="18432" Count="9216" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_Beard_Export_M" PrimitiveType="TriangleList" StartIndex="0" IndexCount="9216" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="Beard_Export_M" Transparent="TRUE" MaterialName="Default">
+        <ParamString Name="AlphaTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Conquistador_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>conquistador_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Eyes_Export_M" Transparent="TRUE" MaterialName="Default">
+        <ParamString Name="AlphaTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Eye_Diffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Eye_Diffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Eyes_AO_u2_v2.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultNormal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Head_Export_M" Transparent="TRUE" MaterialName="Default">
+        <ParamString Name="AlphaTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Head_diffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Head_diffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Head_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>conquistador_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Shirt_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Shirt_diffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Shirt_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Shirt_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Armor_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Armor_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Armor_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="UpperArms_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>UpperArms_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultNormal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="LowerArms_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>LowerArms_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultNormal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="UpperLegs_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>UpperLegs_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultNormal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="LowerLegs_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>LowerLegs_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultNormal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Boots_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Boots_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Boots_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Pants_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Pants_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>pants_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Gloves_Export_M" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>DefaultDiffuse.tga</Value>
+        </ParamString>
+        <ParamString Name="AOTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Gloves_AO.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Gloves_normal.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <Animation Name="conquistador" Duration="0.958333">
+        <AnimationTrack Name="RootNode">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, -0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Pelvis">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.004786, 0.024607, -0.061567" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.002538, 0.999997" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Spine01">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.096788, 0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.105267, -0.001352, -0.012774, 0.994361" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Spine02">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.095333, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.047603, 0.000103, 0.017773, 0.998708" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Spine03">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.095816, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.122672, -0.002068, -0.018924, 0.992265" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Back">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.126130, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.000000, 0.000000, 0.011686, 0.999932" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Collar_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.029970, 0.000000, 0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.058543, 0.033893, -0.069903, 0.995258" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Shoulder_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.134093, -0.017938, 0.018505" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, -0.034723, 0.999397" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Elbow_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.338501, 0.021669, 0.009293" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.001284, -0.000315, 0.031684, 0.999497" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Wrist_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.185864, -0.004096, -0.007197" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.723716, -0.040753, 0.026528, 0.688382" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint10">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.133883, 0.019492, 0.000663" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.707035, -0.010092, -0.707026, 0.010672" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint11">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.001635, -0.000397, -0.031712" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.012521, -0.000380, 0.000983, 0.999921" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint12">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.001064, 0.001134, -0.023201" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.029405, 0.000853, -0.002322, 0.999565" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint13">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000068, 0.000444, -0.018840" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.652218, 0.273151, 0.659275, -0.255650" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint14">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.129391, -0.009919, -0.005631" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.705090, 0.053362, 0.706612, 0.026450" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint15">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.001362, 0.000585, -0.037507" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.034314, -0.001396, 0.002525, 0.999407" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint16">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.002358, -0.000224, -0.028735" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, -0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint17">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.001223, 0.000922, -0.023908" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.702644, 0.079320, 0.705413, -0.048918" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint18">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.119951, -0.038262, -0.006961" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.697575, 0.115713, 0.702483, 0.080729" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint19">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.003984, 0.004761, -0.035504" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.006242, -0.000315, 0.000420, 0.999980" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint20">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.001581, 0.002562, -0.027114" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.005795, 0.000292, -0.000390, 0.999983" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint21">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.003224, -0.000605, -0.026454" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.697519, 0.116046, 0.702450, -0.081022" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint22">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.104749, -0.064268, -0.006404" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.685757, 0.172446, 0.694830, 0.131194" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint23">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.008158, 0.009780, -0.035734" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.017495, -0.001064, 0.001016, 0.999846" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint24">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.001309, 0.003032, -0.025308" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.010047, 0.000616, -0.000579, 0.999949" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint25">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000100, 0.002859, -0.020325" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.684373, 0.177857, 0.693891, -0.136072" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint26">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.044634, -0.058401, -0.005400" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.555104, 0.438018, 0.589866, 0.389946" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint27">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000803, -0.004019, -0.034111" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.046223, 0.003887, -0.000030, 0.998924" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint28">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.001405, -0.009577, -0.022745" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.006284, -0.000528, 0.000025, 0.999980" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Neck">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.004713, 0.107203, -0.028158" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.075589, -0.002051, 0.009115, 0.997095" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Head">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000000, 0.078879, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.118674, -0.001109, -0.009277, 0.992889" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Collar_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.029970, -0.000001, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.996608, 0.071123, 0.020949, 0.035718" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Elbow_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.331984, -0.023772, -0.007146" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.001284, -0.000315, 0.031684, 0.999497" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Wrist_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.190877, 0.000527, 0.005010" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.723597, -0.037833, 0.029598, 0.688549" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint56">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.123535, -0.014007, 0.002922" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.707035, -0.010092, -0.707026, 0.010672" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint57">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000048, 0.002269, 0.030217" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.012521, -0.000380, 0.000983, 0.999921" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint58">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.001337, -0.000639, 0.024478" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.029405, 0.000853, -0.002322, 0.999565" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint59">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000183, 0.000075, 0.017461" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.652218, 0.273151, 0.659275, -0.255650" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint60">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.123666, 0.019466, 0.007557" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.705090, 0.053362, 0.706612, 0.026450" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint61">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.003434, 0.004012, 0.030386" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.034314, -0.001396, 0.002525, 0.999407" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint62">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000401, -0.001813, 0.030977" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint63">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000137, 0.002522, 0.019934" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.702644, 0.079320, 0.705413, -0.048918" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint64">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.113399, 0.047803, 0.010131" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.697575, 0.115713, 0.702483, 0.080729" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint65">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.004301, -0.000118, 0.033125" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.006242, -0.000315, 0.000420, 0.999980" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint66">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.004799, -0.003546, 0.029674" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.005795, 0.000292, -0.000390, 0.999983" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint67">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.004340, -0.000108, 0.022767" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.697519, 0.116046, 0.702450, -0.081022" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint68">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.100778, 0.069862, -0.000437" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.685757, 0.172446, 0.694830, 0.131194" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint69">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.003735, -0.008746, 0.030687" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.017495, -0.001064, 0.001016, 0.999846" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint70">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.002397, -0.001357, 0.027479" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.010047, 0.000616, -0.000579, 0.999949" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint71">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000828, -0.003350, 0.018296" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.684373, 0.177857, 0.693891, -0.136072" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint72">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.039604, 0.067726, -0.004957" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.555104, 0.438018, 0.589866, 0.389946" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint73">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.004316, 0.007447, 0.022198" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.046223, 0.003887, -0.000030, 0.998924" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="joint74">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.008372, 0.009910, 0.032072" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.006284, -0.000528, 0.000025, 0.999980" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Hip_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.071616, -0.079983, -0.003957" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.990389, 0.001882, 0.000678, 0.138294" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Knee_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.012394, 0.391316, 0.009889" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.125010, -0.000724, 0.000212, 0.992155" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Foot_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000576, 0.063491, 0.008782" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.311541, -0.000968, 0.081876, 0.946698" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Toe_L">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000950, 0.101432, -0.000194" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.753751, -0.023585, 0.001777, 0.656735" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Hip_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.075717, -0.078836, 0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.992046, 0.004377, 0.001114, 0.125798" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Knee_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.007118, 0.390534, 0.004946" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.100254, 0.000604, 0.006620, 0.994940" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Ankle_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.001575, 0.483045, -0.000798" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.552317, -0.000253, 0.001049, 0.833634" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Foot_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="-0.000000, 0.073714, 0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.218242, 0.008311, 0.025942, 0.975515" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Toe_R">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.001503, 0.098508, 0.001319" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.525894, 0.478091, 0.501435, -0.493384" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Moustache">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="pointLight1">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="directionalLight1">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.265356, 0.003718, 0.002693, 0.964140" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="directionalLight2">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.358451, 0.000000, 0.000000, 0.933548" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="directionalLight3">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="-0.377630, 0.586506, 0.356267, 0.621675" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Eyes">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Head">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Shirt">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Armor">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="UpperArms">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="LowerArms">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="UpperLegs">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="LowerLegs">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Boots">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Pants">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Gloves">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="Beard">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 0.000000, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+        <AnimationTrack Name="ambientLight2">
+            <PositionKeys Count="1">
+                <PositionKey Time="0.000000" Position="0.000000, 1.090359, -0.000000" />
+            </PositionKeys>
+            <OrientationKeys Count="1">
+                <OrientationKey Time="0.000000" Orientation="0.000000, 0.000000, 0.000000, 1.000000" />
+            </OrientationKeys>
+            <ScaleKeys Count="1">
+                <ScaleKey Time="0.000000" Scale="1.000000, 1.000000, 1.000000" />
+            </ScaleKeys>
+            <AnnotationTrack />
+        </AnimationTrack>
+    </Animation>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Pelvis" Matrix="0.999987, 0.005076, -0.000000, 0.000000, -0.005076, 0.999987, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, -0.004786, 0.024607, -0.061567, 1.000000">
+            <Frame Name="Spine01" Matrix="0.999670, -0.025689, -0.000000, 0.000000, 0.025120, 0.977511, 0.209382, 0.000000, -0.005379, -0.209313, 0.977834, -0.000000, 0.000000, 0.096788, 0.000000, 1.000000">
+                <Frame Name="Spine02" Matrix="0.999368, 0.035509, 0.001487, 0.000000, -0.035490, 0.994836, 0.095086, 0.000000, 0.001897, -0.095079, 0.995468, -0.000000, 0.000000, 0.095333, -0.000000, 1.000000">
+                    <Frame Name="Spine03" Matrix="0.999275, -0.037049, 0.008747, 0.000000, 0.038064, 0.969187, -0.243368, 0.000000, 0.000539, 0.243524, 0.969895, -0.000000, 0.000000, 0.095816, -0.000000, 1.000000">
+                        <Frame Name="Back" Matrix="0.999727, 0.023371, -0.000000, 0.000000, -0.023371, 0.999727, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.126130, -0.000000, 1.000000">
+                            <Frame Name="Collar_L" Matrix="0.987930, -0.143111, -0.059279, 0.000000, 0.135174, 0.983372, -0.121270, 0.000000, 0.075649, 0.111793, 0.990848, -0.000000, 0.029970, 0.000000, 0.000000, 1.000000">
+                                <Frame Name="Shoulder_L" Matrix="0.997589, -0.069403, -0.000000, 0.000000, 0.069403, 0.997589, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.134093, -0.017938, 0.018505, 1.000000">
+                                    <Frame Name="Elbow_L" Matrix="0.997992, 0.063337, 0.000549, 0.000000, -0.063335, 0.997989, -0.002586, 0.000000, -0.000712, 0.002546, 0.999996, -0.000000, 0.338501, 0.021669, 0.009293, 1.000000">
+                                        <Frame Name="Wrist_L" Matrix="0.995271, -0.022465, 0.094506, 0.000000, -0.095511, -0.048937, 0.994225, 0.000000, -0.017710, -0.998549, -0.050852, -0.000000, 0.185864, -0.004096, -0.007197, 1.000000">
+                                            <Frame Name="joint10" Matrix="0.000024, -0.029362, -0.999569, 0.000000, 0.000821, -0.999568, 0.029362, 0.000000, -1.000000, -0.000821, 0.000000, -0.000000, 0.133883, 0.019492, 0.000663, 1.000000">
+                                                <Frame Name="joint11" Matrix="0.999998, 0.001955, 0.000785, 0.000000, -0.001975, 0.999684, 0.025040, 0.000000, -0.000736, -0.025041, 0.999686, -0.000000, 0.001635, -0.000397, -0.031712, 1.000000">
+                                                    <Frame Name="joint12" Matrix="0.999988, -0.004691, -0.001569, 0.000000, 0.004591, 0.998260, -0.058789, 0.000000, 0.001842, 0.058781, 0.998269, -0.000000, 0.001064, 0.001134, -0.023201, 1.000000">
+                                                        <Frame Name="joint13" Matrix="-0.018509, -0.693395, -0.720320, 0.000000, -0.019221, -0.720064, 0.693642, 0.000000, -0.999644, 0.026683, 0.000000, -0.000000, 0.000068, 0.000444, -0.018840, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint14" Matrix="-0.004296, -0.037870, -0.999273, 0.000000, -0.112629, -0.992906, 0.038113, 0.000000, -0.993628, 0.112711, 0.000000, -0.000000, 0.129391, -0.009919, -0.005631, 1.000000">
+                                                <Frame Name="joint15" Matrix="0.999983, 0.004951, 0.002963, 0.000000, -0.005143, 0.997632, 0.068581, 0.000000, -0.002616, -0.068595, 0.997641, -0.000000, -0.001362, 0.000585, -0.037507, 1.000000">
+                                                    <Frame Name="joint16" Matrix="1.000000, 0.000000, -0.000000, 0.000000, -0.000000, 1.000000, 0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, -0.002358, -0.000224, -0.028735, 1.000000">
+                                                        <Frame Name="joint17" Matrix="-0.007797, -0.180483, -0.983547, 0.000000, -0.042452, -0.982631, 0.180651, 0.000000, -0.999068, 0.043162, 0.000000, -0.000000, -0.001223, 0.000922, -0.023908, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint18" Matrix="-0.013745, -0.048016, -0.998752, 0.000000, -0.274859, -0.960187, 0.049944, 0.000000, -0.961386, 0.275202, 0.000000, -0.000000, 0.119951, -0.038262, -0.006961, 1.000000">
+                                                <Frame Name="joint19" Matrix="0.999999, 0.000836, 0.000635, 0.000000, -0.000844, 0.999922, 0.012483, 0.000000, -0.000624, -0.012484, 0.999922, -0.000000, -0.003984, 0.004761, -0.035504, 1.000000">
+                                                    <Frame Name="joint20" Matrix="0.999999, -0.000783, -0.000580, 0.000000, 0.000777, 0.999932, -0.011590, 0.000000, 0.000589, 0.011590, 0.999933, -0.000000, -0.001581, 0.002562, -0.027114, 1.000000">
+                                                        <Frame Name="joint21" Matrix="-0.013804, -0.275716, -0.961140, 0.000000, -0.048062, -0.959937, 0.276062, 0.000000, -0.998749, 0.050005, -0.000000, -0.000000, -0.003224, -0.000605, -0.026454, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint22" Matrix="-0.025051, -0.054197, -0.998216, 0.000000, -0.418827, -0.906101, 0.059706, 0.000000, -0.907721, 0.419575, 0.000000, -0.000000, 0.104749, -0.064268, -0.006404, 1.000000">
+                                                <Frame Name="joint23" Matrix="0.999996, 0.001994, 0.002164, 0.000000, -0.002068, 0.999386, 0.034982, 0.000000, -0.002093, -0.034987, 0.999385, -0.000000, -0.008158, 0.009780, -0.035734, 1.000000">
+                                                    <Frame Name="joint24" Matrix="0.999998, -0.001170, -0.001219, 0.000000, 0.001145, 0.999797, -0.020093, 0.000000, 0.001243, 0.020091, 0.999797, -0.000000, -0.001309, 0.003032, -0.025308, 1.000000">
+                                                        <Frame Name="joint25" Matrix="-0.026235, -0.432279, -0.901358, 0.000000, -0.054603, -0.899703, 0.433074, 0.000000, -0.998163, 0.060579, 0.000000, -0.000000, 0.000100, 0.002859, -0.020325, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint26" Matrix="-0.079603, -0.026259, -0.996481, 0.000000, -0.946323, -0.312164, 0.083822, 0.000000, -0.313266, 0.949665, 0.000000, -0.000000, 0.044634, -0.058401, -0.005400, 1.000000">
+                                                <Frame Name="joint27" Matrix="0.999970, -0.000419, -0.007762, 0.000000, -0.000299, 0.995727, -0.092346, 0.000000, 0.007768, 0.092346, 0.995697, -0.000000, 0.000803, -0.004019, -0.034111, 1.000000">
+                                                    <Frame Name="joint28" Matrix="0.999999, 0.000044, 0.001057, 0.000000, -0.000057, 0.999921, 0.012568, 0.000000, -0.001056, -0.012568, 0.999920, -0.000000, 0.001405, -0.009577, -0.022745, 1.000000" />
+                                                </Frame>
+                                            </Frame>
+                                        </Frame>
+                                    </Frame>
+                                </Frame>
+                            </Frame>
+                            <Frame Name="Neck" Matrix="0.999825, 0.018488, 0.002713, 0.000000, -0.017868, 0.988406, -0.150776, 0.000000, -0.005469, 0.150701, 0.988564, -0.000000, -0.004713, 0.107203, -0.028158, 1.000000">
+                                <Frame Name="Head" Matrix="0.999825, -0.018686, -0.000000, 0.000000, 0.018159, 0.971661, 0.235680, 0.000000, -0.004404, -0.235639, 0.971831, -0.000000, -0.000000, 0.078879, -0.000000, 1.000000" />
+                            </Frame>
+                            <Frame Name="Collar_R" Matrix="0.989005, 0.143261, 0.036675, 0.000000, 0.140268, -0.987331, 0.074174, 0.000000, 0.046836, -0.068214, -0.996571, -0.000000, -0.029970, -0.000001, -0.000000, 1.000000">
+                                <Frame Name="Shoulder_R" Matrix="0.996978, -0.077686, -0.000000, 0.000000, 0.077686, 0.996978, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, -0.136691, 0.017768, -0.019629, 1.000000">
+                                    <Frame Name="Elbow_R" Matrix="0.997992, 0.063337, 0.000549, 0.000000, -0.063335, 0.997989, -0.002586, 0.000000, -0.000712, 0.002546, 0.999997, -0.000000, -0.331984, -0.023772, -0.007146, 1.000000">
+                                        <Frame Name="Wrist_R" Matrix="0.995385, -0.013992, 0.094934, 0.000000, -0.095511, -0.048937, 0.994225, 0.000000, -0.009265, -0.998704, -0.050048, -0.000000, -0.190877, 0.000527, 0.005010, 1.000000">
+                                            <Frame Name="joint56" Matrix="0.000024, -0.029362, -0.999569, 0.000000, 0.000821, -0.999568, 0.029362, 0.000000, -1.000000, -0.000821, -0.000000, -0.000000, -0.123535, -0.014007, 0.002922, 1.000000">
+                                                <Frame Name="joint57" Matrix="0.999998, 0.001955, 0.000785, 0.000000, -0.001975, 0.999684, 0.025040, 0.000000, -0.000736, -0.025041, 0.999686, -0.000000, -0.000048, 0.002269, 0.030217, 1.000000">
+                                                    <Frame Name="joint58" Matrix="0.999988, -0.004691, -0.001569, 0.000000, 0.004591, 0.998260, -0.058789, 0.000000, 0.001842, 0.058781, 0.998269, -0.000000, -0.001337, -0.000639, 0.024478, 1.000000">
+                                                        <Frame Name="joint59" Matrix="-0.018509, -0.693395, -0.720320, 0.000000, -0.019221, -0.720064, 0.693642, 0.000000, -0.999644, 0.026683, -0.000000, -0.000000, 0.000183, 0.000075, 0.017461, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint60" Matrix="-0.004296, -0.037870, -0.999273, 0.000000, -0.112629, -0.992906, 0.038113, 0.000000, -0.993628, 0.112711, -0.000000, -0.000000, -0.123666, 0.019466, 0.007557, 1.000000">
+                                                <Frame Name="joint61" Matrix="0.999983, 0.004951, 0.002963, 0.000000, -0.005143, 0.997632, 0.068581, 0.000000, -0.002616, -0.068595, 0.997641, -0.000000, 0.003434, 0.004012, 0.030386, 1.000000">
+                                                    <Frame Name="joint62" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, -0.000401, -0.001813, 0.030977, 1.000000">
+                                                        <Frame Name="joint63" Matrix="-0.007797, -0.180483, -0.983547, 0.000000, -0.042452, -0.982631, 0.180651, 0.000000, -0.999068, 0.043162, -0.000000, -0.000000, 0.000137, 0.002522, 0.019934, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint64" Matrix="-0.013745, -0.048016, -0.998752, 0.000000, -0.274859, -0.960187, 0.049944, 0.000000, -0.961386, 0.275202, -0.000000, -0.000000, -0.113399, 0.047803, 0.010131, 1.000000">
+                                                <Frame Name="joint65" Matrix="0.999999, 0.000836, 0.000635, 0.000000, -0.000844, 0.999922, 0.012483, 0.000000, -0.000624, -0.012484, 0.999922, -0.000000, 0.004301, -0.000118, 0.033125, 1.000000">
+                                                    <Frame Name="joint66" Matrix="1.000000, -0.000783, -0.000580, 0.000000, 0.000777, 0.999932, -0.011590, 0.000000, 0.000589, 0.011590, 0.999933, -0.000000, 0.004799, -0.003546, 0.029674, 1.000000">
+                                                        <Frame Name="joint67" Matrix="-0.013804, -0.275716, -0.961140, 0.000000, -0.048062, -0.959937, 0.276062, 0.000000, -0.998749, 0.050005, 0.000000, -0.000000, 0.004340, -0.000108, 0.022767, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint68" Matrix="-0.025051, -0.054197, -0.998216, 0.000000, -0.418827, -0.906101, 0.059706, 0.000000, -0.907721, 0.419575, -0.000000, -0.000000, -0.100778, 0.069862, -0.000437, 1.000000">
+                                                <Frame Name="joint69" Matrix="0.999996, 0.001994, 0.002164, 0.000000, -0.002068, 0.999386, 0.034982, 0.000000, -0.002093, -0.034987, 0.999386, -0.000000, 0.003735, -0.008746, 0.030687, 1.000000">
+                                                    <Frame Name="joint70" Matrix="0.999999, -0.001170, -0.001219, 0.000000, 0.001145, 0.999798, -0.020093, 0.000000, 0.001243, 0.020091, 0.999797, -0.000000, 0.002397, -0.001357, 0.027479, 1.000000">
+                                                        <Frame Name="joint71" Matrix="-0.026235, -0.432279, -0.901358, 0.000000, -0.054603, -0.899703, 0.433074, 0.000000, -0.998163, 0.060579, -0.000000, -0.000000, -0.000828, -0.003350, 0.018296, 1.000000" />
+                                                    </Frame>
+                                                </Frame>
+                                            </Frame>
+                                            <Frame Name="joint72" Matrix="-0.079603, -0.026259, -0.996481, 0.000000, -0.946323, -0.312164, 0.083822, 0.000000, -0.313266, 0.949665, -0.000000, -0.000000, -0.039604, 0.067726, -0.004957, 1.000000">
+                                                <Frame Name="joint73" Matrix="0.999970, -0.000419, -0.007762, 0.000000, -0.000299, 0.995727, -0.092346, 0.000000, 0.007768, 0.092346, 0.995697, -0.000000, -0.004316, 0.007447, 0.022198, 1.000000">
+                                                    <Frame Name="joint74" Matrix="0.999999, 0.000044, 0.001057, 0.000000, -0.000057, 0.999921, 0.012568, 0.000000, -0.001056, -0.012568, 0.999920, -0.000000, 0.008372, 0.009910, 0.032072, 1.000000" />
+                                                </Frame>
+                                            </Frame>
+                                        </Frame>
+                                    </Frame>
+                                </Frame>
+                            </Frame>
+                        </Frame>
+                    </Frame>
+                </Frame>
+            </Frame>
+            <Frame Name="Hip_L" Matrix="0.999992, 0.003915, 0.000823, 0.000000, 0.003540, -0.961743, 0.273931, 0.000000, 0.001864, -0.273926, -0.961749, -0.000000, 0.071616, -0.079983, -0.003957, 1.000000">
+                <Frame Name="Knee_L" Matrix="0.999999, 0.000239, 0.001490, 0.000000, -0.000601, 0.968745, 0.248057, 0.000000, -0.001384, -0.248058, 0.968744, -0.000000, 0.012394, 0.391316, 0.009889, 1.000000">
+                    <Frame Name="Ankle_L" Matrix="0.994725, -0.057006, -0.085277, 0.000000, 0.102333, 0.608685, 0.786785, 0.000000, 0.007055, -0.791361, 0.611308, -0.000000, -0.010753, 0.478682, -0.000524, 1.000000">
+                        <Frame Name="Foot_L" Matrix="0.986591, 0.154421, 0.052847, 0.000000, -0.155627, 0.792477, 0.589712, 0.000000, 0.049183, -0.590029, 0.805883, -0.000000, -0.000576, 0.063491, 0.008782, 1.000000">
+                            <Frame Name="Toe_L" Matrix="0.998881, -0.033220, 0.033656, 0.000000, -0.037888, -0.136286, 0.989945, 0.000000, -0.028299, -0.990112, -0.137392, -0.000000, -0.000950, 0.101432, -0.000194, 1.000000" />
+                        </Frame>
+                    </Frame>
+                </Frame>
+            </Frame>
+            <Frame Name="Hip_R" Matrix="0.999959, 0.008966, 0.001110, 0.000000, 0.008405, -0.968311, 0.249604, 0.000000, 0.003313, -0.249585, -0.968347, -0.000000, -0.075717, -0.078836, 0.000000, 1.000000">
+                <Frame Name="Knee_R" Matrix="0.999912, 0.013295, 0.000126, 0.000000, -0.013052, 0.979811, 0.199501, 0.000000, 0.002528, -0.199485, 0.979898, -0.000000, -0.007118, 0.390534, 0.004946, 1.000000">
+                    <Frame Name="Ankle_R" Matrix="0.999998, 0.001470, 0.001581, 0.000000, -0.002029, 0.389890, 0.920859, 0.000000, 0.000737, -0.920860, 0.389892, -0.000000, 0.001575, 0.483045, -0.000798, 1.000000">
+                        <Frame Name="Foot_R" Matrix="0.998516, 0.054241, -0.004892, 0.000000, -0.046986, 0.903395, 0.426227, 0.000000, 0.027538, -0.425364, 0.904603, -0.000000, -0.000000, 0.073714, 0.000000, 1.000000">
+                            <Frame Name="Toe_R" Matrix="0.039984, 0.008050, 0.999168, 0.000000, 0.997650, -0.056002, -0.039472, 0.000000, 0.055638, 0.998398, -0.010270, -0.000000, 0.001503, 0.098508, 0.001319, 1.000000" />
+                        </Frame>
+                    </Frame>
+                </Frame>
+            </Frame>
+        </Frame>
+        <Frame Name="Moustache" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Moustache">
+                <OrientedBoxBound Center="0.000183, 0.571881, -0.190094" Extents="0.087483, 0.014739, 0.034356" Orientation="0.000045, 0.780088, 0.625669, -0.000900" />
+                <SubsetMaterialMapping SubsetName="subset0_Beard_Export_M" MaterialName="Beard_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="pointLight1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <PointLight Name="" Color="0.719424, 0.719424, 0.719424, 0.719424" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="NONE" />
+        </Frame>
+        <Frame Name="directionalLight1" Matrix="0.999958, 0.003220, -0.008599, 0.000000, 0.005740, 0.511701, 0.859144, 0.000000, 0.007167, -0.859158, 0.511661, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <DirectionalLight Name="" Color="0.935252, 0.935252, 0.935252, 0.935252" Direction="0.000000, 0.000000, -1.000000" />
+        </Frame>
+        <Frame Name="directionalLight2" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 0.669263, 0.743025, 0.000000, -0.000000, -0.743025, 0.669263, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <DirectionalLight Name="" Color="0.647482, 0.647482, 0.647482, 0.647482" Direction="0.000000, 0.000000, -1.000000" />
+        </Frame>
+        <Frame Name="directionalLight3" Matrix="0.058168, 0.000000, -0.998307, 0.000000, 0.460159, 0.887432, 0.026812, 0.000000, 0.885929, -0.460939, 0.051620, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <DirectionalLight Name="" Color="0.359712, 0.359712, 0.359712, 0.359712" Direction="0.000000, 0.000000, -1.000000" />
+        </Frame>
+        <Frame Name="Eyes" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Eyes">
+                <OrientedBoxBound Center="0.000000, 0.714138, -0.132111" Extents="0.052424, 0.013928, 0.012104" Orientation="0.707130, 0.000000, 0.000000, 0.707084" />
+                <SubsetMaterialMapping SubsetName="subset0_Eyes_Export_M" MaterialName="Eyes_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Head" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Head">
+                <OrientedBoxBound Center="0.000241, 0.601888, -0.078491" Extents="0.240324, 0.092889, 0.145025" Orientation="-0.003863, 0.002841, 0.707102, 0.707096" />
+                <SubsetMaterialMapping SubsetName="subset0_Head_Export_M" MaterialName="Head_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Shirt" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Shirt">
+                <AxisAlignedBoxBound Center="-0.000000, 0.378287, 0.005911" Extents="0.374980, 0.093462, 0.090120" />
+                <SubsetMaterialMapping SubsetName="subset0_Shirt_Export_M" MaterialName="Shirt_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Armor" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Armor">
+                <OrientedBoxBound Center="-0.007140, 0.193595, -0.034505" Extents="0.307839, 0.134904, 0.220556" Orientation="0.522407, 0.478959, 0.531895, 0.463440" />
+                <SubsetMaterialMapping SubsetName="subset0_Armor_Export_M" MaterialName="Armor_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="UpperArms" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_UpperArms">
+                <OrientedBoxBound Center="-0.000000, 0.359402, 0.003337" Extents="0.506923, 0.050447, 0.058405" Orientation="0.883371, 0.000000, 0.000000, 0.468675" />
+                <SubsetMaterialMapping SubsetName="subset0_UpperArms_Export_M" MaterialName="UpperArms_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="LowerArms" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_LowerArms">
+                <OrientedBoxBound Center="-0.000000, 0.339507, -0.005736" Extents="0.682879, 0.045397, 0.051415" Orientation="0.900373, 0.000000, 0.000000, 0.435119" />
+                <SubsetMaterialMapping SubsetName="subset0_LowerArms_Export_M" MaterialName="LowerArms_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="UpperLegs" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_UpperLegs">
+                <AxisAlignedBoxBound Center="-0.000000, -0.309247, -0.009119" Extents="0.116359, 0.136240, 0.071452" />
+                <SubsetMaterialMapping SubsetName="subset0_UpperLegs_Export_M" MaterialName="UpperLegs_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="LowerLegs" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_LowerLegs">
+                <OrientedBoxBound Center="-0.000000, -0.591923, 0.051058" Extents="0.205003, 0.042642, 0.117780" Orientation="0.484289, -0.515232, -0.484289, 0.515231" />
+                <SubsetMaterialMapping SubsetName="subset0_LowerLegs_Export_M" MaterialName="LowerLegs_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Boots" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Boots">
+                <AxisAlignedBoxBound Center="0.000000, -0.742699, -0.013945" Extents="0.155399, 0.229555, 0.162448" />
+                <SubsetMaterialMapping SubsetName="subset0_Boots_Export_M" MaterialName="Boots_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Pants" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Pants">
+                <AxisAlignedBoxBound Center="-0.000004, -0.114867, -0.017695" Extents="0.155932, 0.194910, 0.105391" />
+                <SubsetMaterialMapping SubsetName="subset0_Pants_Export_M" MaterialName="Pants_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Gloves" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Gloves">
+                <AxisAlignedBoxBound Center="0.000000, 0.335137, -0.009833" Extents="0.907910, 0.080035, 0.124739" />
+                <SubsetMaterialMapping SubsetName="subset0_Gloves_Export_M" MaterialName="Gloves_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="Beard" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Beard">
+                <OrientedBoxBound Center="0.003348, 0.519931, -0.165737" Extents="0.120266, 0.048365, 0.067956" Orientation="-0.297412, 0.638708, -0.288595, 0.648315" />
+                <SubsetMaterialMapping SubsetName="subset0_Beard_Export_M" MaterialName="Beard_Export_M" />
+            </Model>
+        </Frame>
+        <Frame Name="ambientLight2" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 1.090359, -0.000000, 1.000000">
+            <PointLight Name="" Color="0.993789, 0.653356, 0.774065, 0.876873" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="NONE" />
+        </Frame>
+        <Frame Name="Producer Perspective" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <PerspectiveCamera Name="" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 1.000000, 0.000000" UpDirection="0.000000, 0.000000, 1.000000" FieldOfView="40.000000" Aspect="1.333333" ZNear="10.000000" ZFar="4000.000000" FocalLength="21.354494" />
+        </Frame>
+    </Frame>
+</XFileATG>

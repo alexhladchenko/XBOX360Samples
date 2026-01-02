@@ -1,0 +1,108 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="04_Cursor_Prox_Closer_longer_loop.wav" Rights="Sample Code"/>
+    <File Name="07_Cursor_Hotspot_Enter.wav" Rights="Sample Code"/>
+    <File Name="09_Cursor_Inside_short_loop.wav" Rights="Sample Code"/>
+    <File Name="10_Cursor_Hotspot_Exit.wav" Rights="Sample Code"/>
+    <File Name="11_Btn_Interactive_Select.wav" Rights="Sample Code"/>
+    <File Name="11_Cursor_Direction_Select.wav" Rights="Sample Code"/>
+    <File Name="12_Btn_Select.wav" Rights="Sample Code"/>
+    <File Name="19_Btn_Interactive_Focus.wav" Rights="Sample Code"/>
+    <File Name="becky.wma" Rights="Sample Code"/>
+    <File Name="bubbles1.wav" Rights="Sample Code"/>
+    <File Name="bubbles2.wav" Rights="Sample Code"/>
+    <File Name="bubbles3.wav" Rights="Sample Code"/>
+    <File Name="bubbles4.wav" Rights="Sample Code"/>
+    <File Name="coyote1.wav" Rights="Sample Code"/>
+    <File Name="coyote2.wav" Rights="Sample Code"/>
+    <File Name="coyote3.wav" Rights="Sample Code"/>
+    <File Name="crash.wav" Rights="Sample Code"/>
+    <File Name="cricket1.wav" Rights="Sample Code"/>
+    <File Name="cricket2.wav" Rights="Sample Code"/>
+    <File Name="cricket3.wav" Rights="Sample Code"/>
+    <File Name="crickets.wav" Rights="Sample Code"/>
+    <File Name="DockingMono.wav" Rights="Sample Code"/>
+    <File Name="Dolphin4.wav" Rights="Sample Code"/>
+    <File Name="Electro_1.wav" Rights="Sample Code"/>
+    <File Name="EngineStartMono.wav" Rights="Sample Code"/>
+    <File Name="Global A Button Select.wav" Rights="Sample Code"/>
+    <File Name="Global B Button Back.wav" Rights="Sample Code"/>
+    <File Name="Global Keyboard Stroke 1.wav" Rights="Sample Code"/>
+    <File Name="Global Keyboard Stroke 2.wav" Rights="Sample Code"/>
+    <File Name="halo4ch.wav" Rights="Sample Code"/>
+    <File Name="handleattach.wav" Rights="Sample Code"/>
+    <File Name="handledetach.wav" Rights="Sample Code"/>
+    <File Name="heli.wav" Rights="Sample Code"/>
+    <File Name="HipHoppy_1.wav" Rights="Sample Code"/>
+    <File Name="katydid1.wav" Rights="Sample Code"/>
+    <File Name="katydid2.wav" Rights="Sample Code"/>
+    <File Name="MaleDialog1.wav" Rights="Sample Code"/>
+    <File Name="MaleDialog1.xma2" Rights="Sample Code"/>
+    <File Name="MiningMono.wav" Rights="Sample Code"/>
+    <File Name="MusicMono.wav" Rights="Sample Code"/>
+    <File Name="MusicMono.xma" Rights="Sample Code"/>
+    <File Name="MusicMono.xma2" Rights="Sample Code"/>
+    <File Name="MusicSurround.wav" Rights="Sample Code"/>
+    <File Name="MusicSurround.xma" Rights="Sample Code"/>
+    <File Name="MusicSurround.xma2" Rights="Sample Code"/>
+    <File Name="MusicSurround.xwm" Rights="Sample Code"/>
+    <File Name="music1.wma" Rights="Sample Code"/>
+    <File Name="music2.wma" Rights="Sample Code"/>
+    <File Name="navigation.wav" Rights="Sample Code"/>
+    <File Name="owl1.wav" Rights="Sample Code"/>
+    <File Name="owl2.wav" Rights="Sample Code"/>
+    <File Name="owl3.wav" Rights="Sample Code"/>
+    <File Name="PlaneLoop1.wav" Rights="Sample Code"/>
+    <File Name="ProximityBlip2.wav" Rights="Sample Code"/>
+    <File Name="PunchBag1.wav" Rights="Sample Code"/>
+    <File Name="PunchBag2.wav" Rights="Sample Code"/>
+    <File Name="RingFail.wav" Rights="Sample Code"/>
+    <File Name="RingPass.wav" Rights="Sample Code"/>
+    <File Name="shot01.aif" Rights="Sample Code"/>
+    <File Name="shot02.aif" Rights="Sample Code"/>
+    <File Name="shot03.aif" Rights="Sample Code"/>
+    <File Name="shot04.aif" Rights="Sample Code"/>
+    <File Name="Sine8kHz.wav" Rights="Sample Code"/>
+    <File Name="SineLoopWithinFile.xma2" Rights="Sample Code"/>
+    <File Name="SineLoopWholeFile.xma2" Rights="Sample Code"/>
+    <File Name="stone1.wav" Rights="Sample Code"/>
+    <File Name="stone2.wav" Rights="Sample Code"/>
+    <File Name="stone3.wav" Rights="Sample Code"/>
+    <File Name="stone4.wav" Rights="Sample Code"/>
+    <File Name="Techno_1.wav" Rights="Sample Code"/>
+    <File Name="XACT_marker.wav" Rights="Sample Code"/>
+    <File Name="XMA2-bass.xma" Rights="Sample Code"/>
+    <File Name="XMA2-drums.xma" Rights="Sample Code"/>
+    <File Name="XMA2-pad.xma" Rights="Sample Code"/>
+    <File Name="Ambient-01.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-02.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-03.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-04.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-05.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-06.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-07.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-08.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-09.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-10.xma2" Rights="Sample Code"/>
+    <File Name="Ambient-11.xma2" Rights="Sample Code"/>
+    <File Name="Music-01.xma2" Rights="Sample Code"/>
+    <File Name="Music-02.xma2" Rights="Sample Code"/>
+    <File Name="Music-03.xma2" Rights="Sample Code"/>
+    <File Name="Pistol-1.wav" Rights="Sample Code"/>
+    <File Name="Pistol-2.wav" Rights="Sample Code"/>
+    <File Name="Pistol-3.wav" Rights="Sample Code"/>
+    <File Name="Pistol-4.wav" Rights="Sample Code"/>
+    <File Name="Pistol-5.wav" Rights="Sample Code"/>
+    <File Name="Pistol-6.wav" Rights="Sample Code"/>
+    <File Name="Pistol-7.wav" Rights="Sample Code"/>
+    <File Name="XENON_Light.xma" Rights="Sample Code"/>
+    <File Name="XENON_Light_22k.wav" Rights="Sample Code"/>
+</Rights>

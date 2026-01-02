@@ -1,0 +1,46 @@
+<XFileATG Version="1.7">
+    <!-- Time: Wed May 04 16:24:58 2011 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.5.9 -->
+    <!-- DCC: FBX SDK 7.1.0 -->
+    <!-- Stats: 2696 vertices, 3550 triangles, 1 materials, 0.109 seconds to parse scene. -->
+    <LoadHint MeshCount="1" MaterialCount="1" FrameCount="4" />
+    <PhysicalMemoryFile BigEndian="1">scenes\BoxingRing.pmem</PhysicalMemoryFile>
+    <BundledResources>textures\BoxingRing.xpr</BundledResources>
+    <Mesh Name="Mesh_BoxingRing">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="75488" Count="2696" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="75488" Size="21300" Count="10650" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_BoxingRing_FINAL:Ring:Ring1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="10650" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="BoxingRing_FINAL:Ring:Ring1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Ring_DIFF.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Ring_NM.tga</Value>
+        </ParamString>
+    </MaterialInstance>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="BoxingRing_FINAL_GRP" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Frame Name="BoxingRing" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="Mesh_BoxingRing">
+                    <SphereBound Center="12.416946, 23.822332, -57.600529" Radius="378.229309" />
+                    <SubsetMaterialMapping SubsetName="subset0_BoxingRing_FINAL:Ring:Ring1" MaterialName="BoxingRing_FINAL:Ring:Ring1" />
+                </Model>
+            </Frame>
+        </Frame>
+        <Frame Name="Producer Perspective" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000" />
+    </Frame>
+</XFileATG>

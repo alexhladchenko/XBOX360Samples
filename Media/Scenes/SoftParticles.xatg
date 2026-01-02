@@ -1,0 +1,299 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Nov 07 12:27:28 2006 -->
+    <!-- Exporter: Samples Content Exporter for Maya version 1.7 (Debug) -->
+    <!-- DCC: Maya 8.0 -->
+    <!-- Stats: 37752 vertices, 36346 triangles, 7 materials, 1.453 seconds to parse scene. -->
+    <LoadHint MeshCount="9" MaterialCount="7" FrameCount="19" />
+    <PhysicalMemoryFile BigEndian="1">scenes\SoftParticles.pmem</PhysicalMemoryFile>
+    <BundledResources>resource.xpr</BundledResources>
+    <Mesh Name="ground_planeShape">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="98688" Count="4112" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="98688" Size="48852" Count="24426" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_ground" PrimitiveType="TriangleList" StartIndex="0" IndexCount="24426" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape371">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="147552" Size="2928" Count="122" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="150496" Size="696" Count="348" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="348" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape376">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="151200" Size="1320" Count="55" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="152544" Size="228" Count="114" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="114" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape380">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="152800" Size="9096" Count="379" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="161920" Size="2028" Count="1014" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1014" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape381">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="163968" Size="11352" Count="473" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="175328" Size="2616" Count="1308" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="1308" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="polySurfaceShape382">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="177952" Size="960" Count="40" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="178912" Size="144" Count="72" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="72" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="sky_shpereShape">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="179072" Size="11544" Count="481" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="190624" Size="4560" Count="2280" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_sky_lambert" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2280" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="tank_geoShape">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="195200" Size="534768" Count="22282" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="729984" Size="126072" Count="63036" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_left_engine_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="23346" />
+            <IBSubset Name="subset1_right_engine_phong" PrimitiveType="TriangleList" StartIndex="23346" IndexCount="26202" />
+            <IBSubset Name="subset2_turret_phong" PrimitiveType="TriangleList" StartIndex="49548" IndexCount="13488" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="barricade_geoShape">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="24">
+                <VertexDecls Count="4">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="856064" Size="235392" Count="9808" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="1091456" Size="32880" Count="16440" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_barricade_phong" PrimitiveType="TriangleList" StartIndex="0" IndexCount="16440" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="ground" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_ground_diff</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="left_engine_phong" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_engine_diff</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="sky_lambert" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_skybox</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="right_engine_phong" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_engine_diff</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="turret_phong" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_turret_diff</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <MaterialInstance Name="lambert1" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default.dds</Value>
+        </ParamString>
+        <ParamFloat Name="DiffuseColor" Count="4">
+            <Value>0.500000</Value>
+            <Value>0.500000</Value>
+            <Value>0.500000</Value>
+            <Value>1.000000</Value>
+        </ParamFloat>
+    </MaterialInstance>
+    <MaterialInstance Name="barricade_phong" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>softparticles_turret_diff</Value>
+        </ParamString>
+        <ParamInt Name="DiffuseTextureUVIndex" InstanceParam="TRUE">
+            <Value>0</Value>
+        </ParamInt>
+    </MaterialInstance>
+    <Frame Name="" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Manipulator1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000" />
+        <Frame Name="polySurface2" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, -0.014320, -0.806234, 1.000000" />
+        <Frame Name="polySurface3" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, -0.033833, 0.252104, 1.000000" />
+        <Frame Name="polySurface6" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, -0.014320, -0.806234, 1.000000" />
+        <Frame Name="ground_plane" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="ground_planeShape">
+                <AxisAlignedBoxBound Center="-0.045640, 2.726011, 3.349758" Extents="23.937988, 3.881729, 24.153393" />
+                <SubsetMaterialMapping SubsetName="subset0_ground" MaterialName="ground" />
+            </Model>
+        </Frame>
+        <Frame Name="persp1" Matrix="0.965926, 0.000000, 0.258819, 0.000000, 0.036296, 0.990118, -0.135460, 0.000000, -0.256261, 0.140238, 0.956380, -0.000000, 3.106444, -0.470711, -10.278496, 1.000000">
+            <PerspectiveCamera Name="perspShape2" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, -0.000000" FieldOfView="1.178640" Aspect="1.333333" ZNear="0.100000" ZFar="1000.000000" FocalLength="35.000000" />
+        </Frame>
+        <Frame Name="ddirectional_light_2" Matrix="-0.219017, 0.818223, 0.531547, 0.000000, -0.766984, 0.192374, -0.612151, 0.000000, -0.603132, -0.541759, 0.585431, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <DirectionalLight Name="ddirectional_light_Shape2" Color="1.000000, 0.992020, 1.000000, 0.880000" Direction="0.000000, 0.000000, 1.000000" />
+        </Frame>
+        <Frame Name="ambient_light_1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, -5.638314, 4.952125, -0.000000, 1.000000">
+            <AmbientLight Name="ambient_light_Shape1" Color="1.000000, 0.525000, 0.473550, 0.473550" />
+        </Frame>
+        <Frame Name="left_engine_geo1" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Frame Name="polySurface370" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape371">
+                    <OrientedBoxBound Center="1.278146, -0.168948, 0.265968" Extents="0.179557, 0.173129, 0.175411" Orientation="0.364378, -0.637022, -0.440185, 0.517368" />
+                    <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface375" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape376">
+                    <OrientedBoxBound Center="2.369198, -0.048613, 3.427194" Extents="0.231841, 0.066219, 0.107534" Orientation="0.154150, 0.277972, -0.775786, 0.545093" />
+                    <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface379" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape380">
+                    <OrientedBoxBound Center="2.530145, 0.880214, 2.672835" Extents="0.133412, 0.107180, 0.135148" Orientation="-0.414249, -0.412293, 0.677715, 0.446224" />
+                    <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface380" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape381">
+                    <OrientedBoxBound Center="2.017270, -0.077542, 3.391516" Extents="0.263818, 0.195827, 0.195927" Orientation="0.179153, 0.859080, 0.478548, -0.029637" />
+                    <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                </Model>
+            </Frame>
+            <Frame Name="polySurface381" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="polySurfaceShape382">
+                    <OrientedBoxBound Center="1.770296, 0.124892, 3.565858" Extents="0.230268, 0.053490, 0.106519" Orientation="0.174974, 0.264249, -0.777530, 0.543143" />
+                    <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                </Model>
+            </Frame>
+        </Frame>
+        <Frame Name="sky_shpere" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="sky_shpereShape">
+                <AxisAlignedBoxBound Center="-0.000015, 22.818024, 0.000008" Extents="99.403419, 35.373142, 99.403435" />
+                <SubsetMaterialMapping SubsetName="subset0_sky_lambert" MaterialName="sky_lambert" />
+            </Model>
+        </Frame>
+        <Frame Name="directional_light_1" Matrix="0.124896, 0.842658, -0.523764, 0.000000, -0.980093, 0.186899, 0.066981, 0.000000, 0.154333, 0.504972, 0.849226, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <DirectionalLight Name="directional_light_Shape1" Color="1.000000, 0.595212, 0.600000, 0.528000" Direction="0.000000, 0.000000, 1.000000" />
+        </Frame>
+        <Frame Name="tank_geo" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="tank_geoShape">
+                <OrientedBoxBound Center="1.519866, 1.608351, 2.613265" Extents="4.970214, 2.418014, 4.332604" Orientation="-0.092914, 0.132782, -0.135427, 0.977443" />
+                <SubsetMaterialMapping SubsetName="subset0_left_engine_phong" MaterialName="left_engine_phong" />
+                <SubsetMaterialMapping SubsetName="subset1_right_engine_phong" MaterialName="right_engine_phong" />
+                <SubsetMaterialMapping SubsetName="subset2_turret_phong" MaterialName="turret_phong" />
+            </Model>
+        </Frame>
+        <Frame Name="barricade_geo" Matrix="1.000000, 0.000000, -0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="barricade_geoShape">
+                <OrientedBoxBound Center="-3.229091, 3.554775, 4.043236" Extents="26.065441, 2.165380, 11.439610" Orientation="0.908869, -0.032620, 0.401034, 0.109837" />
+                <SubsetMaterialMapping SubsetName="subset0_barricade_phong" MaterialName="barricade_phong" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

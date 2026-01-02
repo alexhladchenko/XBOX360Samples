@@ -1,0 +1,103 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Jun 02 14:07:31 2009 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.6.0 (DEBUG) -->
+    <!-- DCC: FBX SDK 6.1.0 -->
+    <!-- Stats: 8905 vertices, 11972 triangles, 2 materials, 1.123 seconds to parse scene. -->
+    <LoadHint MeshCount="3" MaterialCount="2" FrameCount="5" />
+    <PhysicalMemoryFile BigEndian="1">scenes\Biplane.pmem</PhysicalMemoryFile>
+    <BundledResources>textures\Biplane.xpr</BundledResources>
+    <Mesh Name="Mesh_Propeller">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="18620" Count="665" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="18624" Size="6240" Count="3120" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_08 - Default" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3120" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_Body">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="24864" Size="88284" Count="3153" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="113152" Size="22224" Count="11112" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_08 - Default" PrimitiveType="TriangleList" StartIndex="0" IndexCount="11112" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_WingsEtc">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="135392" Size="142436" Count="5087" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="277856" Size="43368" Count="21684" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_08 - Default" PrimitiveType="TriangleList" StartIndex="0" IndexCount="16140" />
+            <IBSubset Name="subset1_Pilot" PrimitiveType="TriangleList" StartIndex="16140" IndexCount="5544" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="08 - Default" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Bi.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default-normalmap.dds</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="Pilot" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>pilot.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default-normalmap.dds</Value>
+        </ParamString>
+    </MaterialInstance>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Propeller" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.250000, 3.250000, 1.000000">
+            <Model Mesh="Mesh_Propeller">
+                <AxisAlignedBoxBound Center="0.000499, -0.005983, 0.022649" Extents="1.527205, 0.357935, 0.175171" />
+                <SubsetMaterialMapping SubsetName="subset0_08 - Default" MaterialName="08 - Default" />
+            </Model>
+        </Frame>
+        <Frame Name="Bi-Plane" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Frame Name="Body" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="Mesh_Body">
+                    <OrientedBoxBound Center="0.038333, 0.444225, -0.165152" Extents="3.299549, 1.232109, 0.834230" Orientation="0.519618, -0.502113, 0.490113, 0.487512" />
+                    <SubsetMaterialMapping SubsetName="subset0_08 - Default" MaterialName="08 - Default" />
+                </Model>
+            </Frame>
+            <Frame Name="WingsEtc" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+                <Model Mesh="Mesh_WingsEtc">
+                    <AxisAlignedBoxBound Center="-0.000001, 0.004009, 1.619675" Extents="4.507215, 1.483668, 1.238805" />
+                    <SubsetMaterialMapping SubsetName="subset0_08 - Default" MaterialName="08 - Default" />
+                    <SubsetMaterialMapping SubsetName="subset1_Pilot" MaterialName="Pilot" />
+                </Model>
+            </Frame>
+        </Frame>
+    </Frame>
+</XFileATG>

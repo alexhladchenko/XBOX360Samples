@@ -1,0 +1,83 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Dec 15 16:53:20 2009 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.5.8 (DEBUG) -->
+    <!-- DCC: FBX SDK 6.1.0 -->
+    <!-- Stats: 906 vertices, 432 triangles, 1 materials, 0.156 seconds to parse scene. -->
+    <LoadHint MeshCount="3" MaterialCount="1" AnimationCount="0" FrameCount="4" />
+    <PhysicalMemoryFile BigEndian="1">scenes\ThrottleTop.pmem</PhysicalMemoryFile>
+    <Mesh Name="Mesh_pCylinder1">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="5656" Count="202" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="5664" Size="720" Count="360" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="360" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_pCube2">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="6400" Size="9856" Count="352" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="16256" Size="936" Count="468" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="468" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_pCube4">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="17216" Size="9856" Count="352" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="27072" Size="936" Count="468" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert1" PrimitiveType="TriangleList" StartIndex="0" IndexCount="468" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="lambert1" MaterialName="Default"/>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="pCylinder1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 0.999981, 0.006198, 0.000000, -0.000000, -0.006198, 0.999981, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_pCylinder1">
+                <AxisAlignedBoxBound Center="0.480067, 2.067586, 0.000000" Extents="0.196830, 0.196830, 1.211647" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert1" MaterialName="lambert1" />
+            </Model>
+        </Frame>
+        <Frame Name="pCube2" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_pCube2">
+                <AxisAlignedBoxBound Center="0.135118, 1.008725, 1.000000" Extents="0.620688, 1.537255, 0.096186" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert1" MaterialName="lambert1" />
+            </Model>
+        </Frame>
+        <Frame Name="pCube4" Matrix="1.000000, 0.000000, 0.000000, 0.000000, -0.000000, 0.999981, 0.006198, 0.000000, -0.000000, -0.006198, 0.999981, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_pCube4">
+                <AxisAlignedBoxBound Center="0.135118, 1.008725, -1.000000" Extents="0.620688, 1.537255, 0.096186" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert1" MaterialName="lambert1" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

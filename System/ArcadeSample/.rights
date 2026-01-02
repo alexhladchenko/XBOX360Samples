@@ -1,0 +1,80 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="screenshot.jpg" Rights="Sample Code"/>
+    <File Name="App.cpp" Rights="Sample Code"/>
+    <File Name="App.h" Rights="Sample Code"/>
+    <File Name="AppXuiControl.h" Rights="Sample Code"/>
+    <File Name="AppXuiModule.cpp" Rights="Sample Code"/>
+    <File Name="AppXuiModule.h" Rights="Sample Code"/>
+    <File Name="AppXuiRectControl.cpp" Rights="Sample Code"/>
+    <File Name="AppXuiRectControl.h" Rights="Sample Code"/>
+    <File Name="AppXuiScene.cpp" Rights="Sample Code"/>
+    <File Name="AppXuiScene.h" Rights="Sample Code"/>
+    <File Name="AppXuiTextControl.cpp" Rights="Sample Code"/>
+    <File Name="AppXuiTextControl.h" Rights="Sample Code"/>
+    <File Name="ArcadeSamplePackage.xlast" Rights="Sample Code"/>
+    <File Name="BuildArcadePackageDir.cmd" Rights="Sample Code"/>
+    <File Name="BuildArcadeSubmissionDir.cmd" Rights="Sample Code"/>
+    <File Name="BuildXuiPkg.cmd" Rights="Sample Code"/>
+    <File Name="Constants.h" Rights="Sample Code"/>
+    <File Name="GameConnectScene.cpp" Rights="Sample Code"/>
+    <File Name="GameConnectScene.h" Rights="Sample Code"/>
+    <File Name="GameEndScene.cpp" Rights="Sample Code"/>
+    <File Name="GameEndScene.h" Rights="Sample Code"/>
+    <File Name="GameListScene.cpp" Rights="Sample Code"/>
+    <File Name="GameListScene.h" Rights="Sample Code"/>
+    <File Name="GameLobbyScene.cpp" Rights="Sample Code"/>
+    <File Name="GameLobbyScene.h" Rights="Sample Code"/>
+    <File Name="GameOptionsScene.cpp" Rights="Sample Code"/>
+    <File Name="GameOptionsScene.h" Rights="Sample Code"/>
+    <File Name="GamePlayScene.cpp" Rights="Sample Code"/>
+    <File Name="GamePlayScene.h" Rights="Sample Code"/>
+    <File Name="GameStartScene.cpp" Rights="Sample Code"/>
+    <File Name="GameStartScene.h" Rights="Sample Code"/>
+    <File Name="GameTypeScene.cpp" Rights="Sample Code"/>
+    <File Name="GameTypeScene.h" Rights="Sample Code"/>
+    <File Name="GamerPics.h" Rights="Sample Code"/>
+    <File Name="HelpOptionsScene.cpp" Rights="Sample Code"/>
+    <File Name="HelpOptionsScene.h" Rights="Sample Code"/>
+    <File Name="Leaderboards.h" Rights="Sample Code"/>
+    <File Name="LeaderboardScene.cpp" Rights="Sample Code"/>
+    <File Name="LeaderboardScene.h" Rights="Sample Code"/>
+    <File Name="MainMenuScene.cpp" Rights="Sample Code"/>
+    <File Name="MainMenuScene.h" Rights="Sample Code"/>
+    <File Name="NetMsg.h" Rights="Sample Code"/>
+    <File Name="Player.cpp" Rights="Sample Code"/>
+    <File Name="Player.h" Rights="Sample Code"/>
+    <File Name="QuickMatchScene.cpp" Rights="Sample Code"/>
+    <File Name="QuickMatchScene.h" Rights="Sample Code"/>
+    <File Name="stdafx.cpp" Rights="Sample Code"/>
+    <File Name="stdafx.h" Rights="Sample Code"/>
+    <File Name="Utils.h" Rights="Sample Code"/>
+    <File Name="XAGamerPics.cpp" Rights="Sample Code"/>
+    <File Name="XAGamerPics.h" Rights="Sample Code"/>
+    <File Name="XALeaderboards.h" Rights="Sample Code"/>
+    <File Name="XuiArena.cpp" Rights="Sample Code"/>
+    <File Name="XuiArena.h" Rights="Sample Code"/>
+    <File Name="XuiBall.cpp" Rights="Sample Code"/>
+    <File Name="XuiBall.h" Rights="Sample Code"/>
+    <File Name="XuiCountdown.cpp" Rights="Sample Code"/>
+    <File Name="XuiCountdown.h" Rights="Sample Code"/>
+    <File Name="XuiPaddle.cpp" Rights="Sample Code"/>
+    <File Name="XuiPaddle.h" Rights="Sample Code"/>
+    <File Name="XuiScore.cpp" Rights="Sample Code"/>
+    <File Name="XuiScore.h" Rights="Sample Code"/>
+    <File Name="XuiScoreboard.cpp" Rights="Sample Code"/>
+    <File Name="XuiScoreboard.h" Rights="Sample Code"/>
+    <File Name="xex-cert.xml" Rights="Sample Code"/>
+    <File Name="xex-dev.xml" Rights="Sample Code"/>
+    <File Name="ArcadeSample2010.sln" Rights="Sample Code"/>
+    <File Name="ArcadeSample2010.vcxproj" Rights="Sample Code"/>
+    <File Name="ArcadeSample2010.vcxproj.filters" Rights="Sample Code"/>
+</Rights>

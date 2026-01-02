@@ -1,0 +1,43 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Jun 02 14:08:06 2009 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.6.0 (DEBUG) -->
+    <!-- DCC: FBX SDK 6.1.0 -->
+    <!-- Stats: 663 vertices, 1200 triangles, 1 materials, 0.218 seconds to parse scene. -->
+    <LoadHint MeshCount="1" MaterialCount="1" FrameCount="2" />
+    <PhysicalMemoryFile BigEndian="1">scenes\Ring.pmem</PhysicalMemoryFile>
+    <BundledResources>textures\Ring.xpr</BundledResources>
+    <Mesh Name="Mesh_Ring">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="18564" Count="663" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="18592" Size="7200" Count="3600" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="3600" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="lambert2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>Checkerboard.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default-normalmap.dds</Value>
+        </ParamString>
+    </MaterialInstance>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Ring" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Ring">
+                <AxisAlignedBoxBound Center="-0.000005, 0.000005, 0.000000" Extents="17.000004, 16.966465, 2.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

@@ -1,0 +1,820 @@
+<XFileATG Version="1.6" />
+<!-- Time: Fri Mar 10 18:34:37 2006 -->
+<!-- Exporter: ATG Content Exporter for Maya version 0.9 (Debug) -->
+<!-- DCC: Maya 7.0 -->
+<!-- Stats: 6694 vertices, 9080 triangles, 3 materials, 1.188 seconds to parse scene. -->
+<LoadHint MeshCount="31" MaterialCount="3" FrameCount="52" />
+<PhysicalMemoryFile>scenes\MultiDeviceRender.pmem</PhysicalMemoryFile>
+<BundledResources>textures\MultiDeviceRender.xpr</BundledResources>
+<StaticMesh Name="pCylinderShape1">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="0" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="3488" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape2">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="3968" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="7456" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape3">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="7936" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="11424" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape4">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="11904" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="15392" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape5">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="15872" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="19360" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape6">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="19840" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="23328" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape7">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="23808" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="27296" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape8">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="27776" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="31264" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape9">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="31744" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="35232" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape10">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="35712" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="39200" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape11">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="39680" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="43168" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape12">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="43648" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="47136" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape13">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="47616" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="51104" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape14">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="51584" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="55072" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape15">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="55552" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="59040" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape16">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="59520" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="63008" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape17">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="63488" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="66976" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape18">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="67456" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="70944" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape19">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="71424" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="74912" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape20">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="75392" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="78880" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pCylinderShape21">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="79360" Size="3472" Count="124" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="82848" Size="480" Count="240" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="240" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape1">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="83328" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="95680" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape2">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="100480" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="112832" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape3">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="117632" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="129984" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape4">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="134784" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="147136" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape5">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="151936" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="164288" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape6">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="169088" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="181440" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape7">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="186240" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="198592" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape8">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="203392" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="215744" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pTorusShape9">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="220544" Size="12348" Count="441" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="232896" Size="4800" Count="2400" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="2400" />
+    </MeshTopology>
+</StaticMesh>
+<StaticMesh Name="pPlaneShape1">
+    <MeshTopology VertexBufferCount="1">
+        <VertexBuffer Name="Default" Stream="0">
+            <VertexDecls Count="5">
+                <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                <VertexDecl Offset="16" Type="DEC3N" Usage="TANGENT" />
+                <VertexDecl Offset="20" Type="DEC3N" Usage="BINORMAL" />
+                <VertexDecl Offset="24" Type="FLOAT16_2" Usage="TEXCOORD" />
+            </VertexDecls>
+            <PhysicalBinaryData Offset="237696" Size="3388" Count="121" />
+        </VertexBuffer>
+        <IndexBuffer IndexSize="16">
+            <PhysicalBinaryData Offset="241088" Size="1200" Count="600" />
+        </IndexBuffer>
+        <IBSubset Name="subset0_lambert4" PrimitiveType="TriangleList" StartIndex="0" IndexCount="600" />
+    </MeshTopology>
+</StaticMesh>
+<MaterialInstance Name="lambert2" MaterialName="Default">
+    <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>WallStone.bmp</Value>
+    </ParamString>
+    <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>WallStoneNorm.bmp</Value>
+    </ParamString>
+</MaterialInstance>
+<MaterialInstance Name="lambert3" MaterialName="Default">
+    <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>RoofPlanks.bmp</Value>
+    </ParamString>
+    <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>RoofPlanksBump_norm.dds</Value>
+    </ParamString>
+</MaterialInstance>
+<MaterialInstance Name="lambert4" MaterialName="Default">
+    <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>Flagstone.bmp</Value>
+    </ParamString>
+    <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+        <Value>FlagstoneNorm.bmp</Value>
+    </ParamString>
+</MaterialInstance>
+<Frame Name="" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+    <Frame Name="ViewCompass" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000" />
+    <Frame Name="UniversalManip" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000" />
+    <Frame Name="UniversalManip1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000" />
+    <Frame Name="pCylinder1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, -5.000000, 1.000000">
+        <Model Mesh="pCylinderShape1">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder2" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, -3.000000, 1.000000">
+        <Model Mesh="pCylinderShape2">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder3" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, -1.000000, 1.000000">
+        <Model Mesh="pCylinderShape3">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder4" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, 1.000000, 1.000000">
+        <Model Mesh="pCylinderShape4">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder5" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, 3.000000, 1.000000">
+        <Model Mesh="pCylinderShape5">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder6" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 1.000000, 5.000000, 1.000000">
+        <Model Mesh="pCylinderShape6">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder7" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 3.000000, -4.000000, 1.000000">
+        <Model Mesh="pCylinderShape7">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder8" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 3.000000, -2.000000, 1.000000">
+        <Model Mesh="pCylinderShape8">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder9" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 3.000000, 0.000000, 1.000000">
+        <Model Mesh="pCylinderShape9">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder10" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 3.000000, 2.000000, 1.000000">
+        <Model Mesh="pCylinderShape10">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder11" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 3.000000, 4.000000, 1.000000">
+        <Model Mesh="pCylinderShape11">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder12" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 5.000000, -3.000000, 1.000000">
+        <Model Mesh="pCylinderShape12">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder13" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 7.000000, -2.000000, 1.000000">
+        <Model Mesh="pCylinderShape13">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder14" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 9.000000, -1.000000, 1.000000">
+        <Model Mesh="pCylinderShape14">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder15" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 11.000000, 0.000000, 1.000000">
+        <Model Mesh="pCylinderShape15">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder16" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 5.000000, -1.000000, 1.000000">
+        <Model Mesh="pCylinderShape16">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder17" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 5.000000, 1.000000, 1.000000">
+        <Model Mesh="pCylinderShape17">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder18" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 5.000000, 3.000000, 1.000000">
+        <Model Mesh="pCylinderShape18">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder19" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 7.000000, 0.000000, 1.000000">
+        <Model Mesh="pCylinderShape19">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder20" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 7.000000, 2.000000, 1.000000">
+        <Model Mesh="pCylinderShape20">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pCylinder21" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -7.000000, 9.000000, 1.000000, 1.000000">
+        <Model Mesh="pCylinderShape21">
+            <AxisAlignedBoxBound Center="-0.000000, 0.000000, 0.000000" Extents="1.000000, 1.000000, 1.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, 0.000000, 1.000000">
+        <Model Mesh="pTorusShape1">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus2" Matrix="0.000000, 1.000000, 0.000000, 0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, 4.000000, 1.000000">
+        <Model Mesh="pTorusShape2">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus3" Matrix="-1.000000, 0.000000, 0.000000, 0.000000, -0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, 8.000000, 1.000000">
+        <Model Mesh="pTorusShape3">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus4" Matrix="0.000000, -1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, 12.000000, 1.000000">
+        <Model Mesh="pTorusShape4">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus5" Matrix="1.000000, -0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, 16.000000, 1.000000">
+        <Model Mesh="pTorusShape5">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus6" Matrix="0.000000, 1.000000, 0.000000, 0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, -4.000000, 1.000000">
+        <Model Mesh="pTorusShape6">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus7" Matrix="-1.000000, 0.000000, 0.000000, 0.000000, -0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, -8.000000, 1.000000">
+        <Model Mesh="pTorusShape7">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus8" Matrix="0.000000, -1.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, -12.000000, 1.000000">
+        <Model Mesh="pTorusShape8">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="pTorus9" Matrix="1.000000, -0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 7.000000, 4.000000, -16.000000, 1.000000">
+        <Model Mesh="pTorusShape9">
+            <AxisAlignedBoxBound Center="-0.000000, -0.000000, 0.000000" Extents="3.500000, 0.500000, 3.500001" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+        </Model>
+    </Frame>
+    <Frame Name="camera1_group" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+        <Frame Name="camera1" Matrix="0.173852, 0.000000, 0.984772, 0.000000, -0.489748, 0.867566, 0.086460, 0.000000, -0.854355, -0.497321, 0.150828, 0.000000, 9.248240, 15.738276, -2.637529, 1.000000">
+            <PerspectiveCamera Name="cameraShape1" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, 0.000000" FieldOfView="0.660595" Aspect="1.333333" ZNear="0.010000" ZFar="1000.000000" FocalLength="35.000000" />
+        </Frame>
+        <Frame Name="camera1_aim" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -6.925102, 6.323747, 0.217722, 1.000000" />
+    </Frame>
+    <Frame Name="camera2_group" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+        <Frame Name="camera2" Matrix="0.904842, 0.000343, -0.425747, 0.000000, 0.048276, 0.993467, 0.103402, 0.000000, 0.423001, -0.114116, 0.898915, 0.000000, 1.607267, 5.903346, -11.768410, 1.000000">
+            <PerspectiveCamera Name="cameraShape2" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, 0.000000" FieldOfView="0.660595" Aspect="1.333333" ZNear="0.010000" ZFar="1000.000000" FocalLength="35.000000" />
+        </Frame>
+        <Frame Name="camera2_aim" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 13.792562, 2.616023, 14.126411, 1.000000" />
+    </Frame>
+    <Frame Name="camera3_group" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+        <Frame Name="camera3" Matrix="-0.281822, -0.000334, 0.959467, 0.000000, 0.238512, 0.968585, 0.070395, 0.000000, -0.929348, 0.248683, -0.272889, 0.000000, 15.641759, 2.019361, 6.892696, 1.000000">
+            <PerspectiveCamera Name="cameraShape3" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, 0.000000" FieldOfView="0.660595" Aspect="1.333333" ZNear="0.010000" ZFar="1000.000000" FocalLength="35.000000" />
+        </Frame>
+        <Frame Name="camera3_aim" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -6.700015, 7.997767, 0.332386, 1.000000" />
+    </Frame>
+    <Frame Name="camera4_group" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+        <Frame Name="camera4" Matrix="-0.628494, 0.000000, 0.777814, 0.000000, -0.235824, 0.952931, -0.190552, 0.000000, -0.741203, -0.303188, -0.598911, 0.000000, 30.733837, 16.388397, 24.690922, 1.000000">
+            <PerspectiveCamera Name="cameraShape4" EyePoint="0.000000, 0.000000, 0.000000" LookDirection="0.000000, 0.000000, 1.000000" UpDirection="0.000000, 1.000000, 0.000000" FieldOfView="0.660595" Aspect="1.333333" ZNear="0.010000" ZFar="1000.000000" FocalLength="35.000000" />
+        </Frame>
+        <Frame Name="camera4_aim" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -3.621902, 2.335231, -3.069399, 1.000000" />
+    </Frame>
+    <Frame Name="pointLight1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -4.733590, 7.533436, 0.000000, 1.000000">
+        <PointLight Name="pointLightShape1" Color="1.000000, 1.000000, 1.000000, 1.000000" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="LINEAR" />
+    </Frame>
+    <Frame Name="pointLight2" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 4.789651, 6.327703, 0.000000, 1.000000">
+        <PointLight Name="pointLightShape2" Color="1.000000, 1.000000, 1.000000, 1.000000" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="LINEAR" />
+    </Frame>
+    <Frame Name="pointLight3" Matrix="0.000000, 1.000000, 0.000000, 0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 10.278823, 7.244829, -11.014901, 1.000000">
+        <PointLight Name="pointLightShape3" Color="1.000000, 1.000000, 1.000000, 1.000000" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="LINEAR" />
+    </Frame>
+    <Frame Name="pointLight4" Matrix="-1.000000, 0.000000, 0.000000, 0.000000, -0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 10.278823, 8.223376, 12.345365, 1.000000">
+        <PointLight Name="pointLightShape4" Color="1.000000, 1.000000, 1.000000, 1.000000" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="LINEAR" />
+    </Frame>
+    <Frame Name="pointLight5" Matrix="0.000000, 1.000000, 0.000000, 0.000000, -1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, -21.789251, 3.662450, -0.565537, 1.000000">
+        <PointLight Name="pointLightShape5" Color="1.000000, 1.000000, 1.000000, 1.000000" Position="0.000000, 0.000000, 0.000000" Range="20.000000" Falloff="LINEAR" />
+    </Frame>
+    <Frame Name="pPlane1" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000">
+        <Model Mesh="pPlaneShape1">
+            <AxisAlignedBoxBound Center="0.000000, 0.000000, 0.000000" Extents="20.000000, 0.000000, 20.000000" />
+            <SubsetMaterialMapping SubsetName="subset0_lambert4" MaterialName="lambert4" />
+        </Model>
+    </Frame>
+</Frame>

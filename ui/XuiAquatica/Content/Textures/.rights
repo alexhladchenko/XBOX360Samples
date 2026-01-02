@@ -1,0 +1,56 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="clift2.tga" Rights="Sample Code"/>
+    <File Name="corallb.tga" Rights="Sample Code"/>
+    <File Name="corallbn.tga" Rights="Sample Code"/>
+    <File Name="diff_all.tga" Rights="Sample Code"/>
+    <File Name="flat_dif9.tga" Rights="Sample Code"/>
+    <File Name="flat_dif10.tga" Rights="Sample Code"/>
+    <File Name="flat_dif15.tga" Rights="Sample Code"/>
+    <File Name="foot.bmp" Rights="Sample Code"/>
+    <File Name="leaf_dif1.bmp" Rights="Sample Code"/>
+    <File Name="nail4colr.bmp" Rights="Sample Code"/>
+    <File Name="nail4tsnm.bmp" Rights="Sample Code"/>
+    <File Name="nailcolr.bmp" Rights="Sample Code"/>
+    <File Name="shark1.bmp" Rights="Sample Code"/>
+    <File Name="shark2.bmp" Rights="Sample Code"/>
+    <File Name="skirt.tga" Rights="Sample Code"/>
+    <File Name="stone3.tga" Rights="Sample Code"/>
+    <File Name="stonec.tga" Rights="Sample Code"/>
+    <File Name="stonen.tga" Rights="Sample Code"/>
+    <File Name="stuntc2.tga" Rights="Sample Code"/>
+    <File Name="stuntc.tga" Rights="Sample Code"/>
+    <File Name="stuntn3.tga" Rights="Sample Code"/>
+    <File Name="tankc.tga" Rights="Sample Code"/>
+    <File Name="tankn.tga" Rights="Sample Code"/>
+    <File Name="turtle1.bmp" Rights="Sample Code"/>
+    <File Name="turtle2.bmp" Rights="Sample Code"/>
+    <File Name="ud1.bmp" Rights="Sample Code"/>
+    <File Name="ud2.bmp" Rights="Sample Code"/>
+    <File Name="vop2.tga" Rights="Sample Code"/>
+    <File Name="vop2n.tga" Rights="Sample Code"/>
+    <File Name="vop.tga" Rights="Sample Code"/>
+    <File Name="wall7c.tga" Rights="Sample Code"/>
+    <File Name="wall7n.tga" Rights="Sample Code"/>
+    <File Name="xui_coral_orange.tga" Rights="Sample Code"/>
+    <File Name="xui_coral_purple.tga" Rights="Sample Code"/>
+    <File Name="xui_coral_tube_a.tga" Rights="Sample Code"/>
+    <File Name="xui_coral_tube_b.tga" Rights="Sample Code"/>
+    <File Name="xui_coral_tube_c.tga" Rights="Sample Code"/>
+    <File Name="xui_rock_c.tga" Rights="Sample Code"/>
+    <File Name="xui_rock_f.tga" Rights="Sample Code"/>
+    <File Name="xui_rock_fn.tga" Rights="Sample Code"/>
+    <File Name="xui_sand.tga" Rights="Sample Code"/>
+    <File Name="xui_sandn.tga" Rights="Sample Code"/>
+    <File Name="z_spiral.tga" Rights="Sample Code"/>
+    <File Name="z_spiraln.tga" Rights="Sample Code"/>
+    <File Name="zelen_a.tga" Rights="Sample Code"/>
+</Rights>

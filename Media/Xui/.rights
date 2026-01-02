@@ -1,0 +1,42 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="aboutbox.xui" Rights="Sample Code"/>
+    <File Name="choosedolphin_menu.xui" Rights="Sample Code"/>
+    <File Name="dolphin_icon.bmp" Rights="Sample Code"/>
+    <File Name="dolphin_menu.xui" Rights="Sample Code"/>
+    <File Name="dolphin_video.wmv" Rights="Sample Code"/>
+    <File Name="MikesBestCrash.wmv" Rights="Sample Code"/>
+    <File Name="options_menu.xui" Rights="Sample Code"/>
+    <File Name="signin_menu.xui" Rights="Sample Code"/>
+    <File Name="simple_scene.xui" Rights="Sample Code"/>
+    <File Name="simple_scene_skin.xui" Rights="Sample Code"/>
+    <File Name="skin_default.xui" Rights="Sample Code"/>
+    <File Name="skin_keyboard.xui" Rights="Sample Code"/>
+    <File Name="skin_menu.xui" Rights="Sample Code"/>
+    <File Name="skin_orange.xui" Rights="Sample Code"/>
+    <File Name="tabbed_scene.xui" Rights="Sample Code"/>
+    <File Name="us_keyboard.xui" Rights="Sample Code"/>
+    <File Name="xarialuni.ttf" Rights="Sample Code"/>
+    <File Name="xui_video.xui" Rights="Sample Code"/>
+    <File Name="xuieffect_main.xui" Rights="Sample Code"/>
+    <File Name="xuilocale_strings.resx" Rights="Sample Code"/>
+    <File Name="xuilocale_main.xui" Rights="Sample Code"/>
+    <File Name="multiinput_scene.xui" Rights="Sample Code"/>
+    <File Name="multiinput_notconnected_scene.xui" Rights="Sample Code"/>
+    <File Name="multiinput_usermenu_scene.xui" Rights="Sample Code"/>
+    <File Name="multiinput_carmodel_scene.xui" Rights="Sample Code"/>
+    <File Name="multiinput_carcolor_scene.xui" Rights="Sample Code"/>
+    <File Name="XuiFontRenderer.xui" Rights="Sample Code"/>
+    <File Name="a.png" Rights="Sample Code"/>
+    <File Name="b.png" Rights="Sample Code"/>
+    <File Name="sceneviewer_skin_default.xui" Rights="Sample Code"/>
+    <File Name="SceneViewerFileDialog.xui" Rights="Sample Code"/>
+</Rights>

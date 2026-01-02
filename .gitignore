@@ -1,0 +1,28 @@
+# Visual Studio
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.vcxproj.user
+ipch/
+
+# Build output
+Debug/
+Release/
+x64/
+
+# Intermediate
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+
+# Xbox 360
+*.xex
+*.map
+
+# OS
+Thumbs.db
+.DS_Store
+

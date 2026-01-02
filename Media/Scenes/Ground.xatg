@@ -1,0 +1,99 @@
+<XFileATG Version="1.7">
+    <!-- Time: Tue Jun 02 14:07:57 2009 -->
+    <!-- Exporter: Samples Content Exporter for FBX version 2.6.0 (DEBUG) -->
+    <!-- DCC: FBX SDK 6.1.0 -->
+    <!-- Stats: 132 vertices, 202 triangles, 2 materials, 0.296 seconds to parse scene. -->
+    <LoadHint MeshCount="3" MaterialCount="2" FrameCount="4" />
+    <PhysicalMemoryFile BigEndian="1">scenes\ground.pmem</PhysicalMemoryFile>
+    <BundledResources>textures\ground.xpr</BundledResources>
+    <Mesh Name="Mesh_Runway">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="0" Size="112" Count="4" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="128" Size="12" Count="6" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert3" PrimitiveType="TriangleList" StartIndex="0" IndexCount="6" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_GroundPlane">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="160" Size="224" Count="8" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="384" Size="48" Count="24" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="24" />
+        </MeshTopology>
+    </Mesh>
+    <Mesh Name="Mesh_WorldPlane">
+        <MeshTopology VertexBufferCount="1">
+            <VertexBuffer Name="Default" Stream="0" Stride="28">
+                <VertexDecls Count="5">
+                    <VertexDecl Offset="0" Type="FLOAT3" Usage="POSITION" />
+                    <VertexDecl Offset="12" Type="DEC3N" Usage="NORMAL" />
+                    <VertexDecl Offset="16" Type="FLOAT16_2" Usage="TEXCOORD" />
+                    <VertexDecl Offset="20" Type="DEC3N" Usage="TANGENT" />
+                    <VertexDecl Offset="24" Type="DEC3N" Usage="BINORMAL" />
+                </VertexDecls>
+                <PhysicalBinaryData Offset="448" Size="3360" Count="120" />
+            </VertexBuffer>
+            <IndexBuffer IndexSize="16">
+                <PhysicalBinaryData Offset="3808" Size="1152" Count="576" />
+            </IndexBuffer>
+            <IBSubset Name="subset0_lambert2" PrimitiveType="TriangleList" StartIndex="0" IndexCount="576" />
+        </MeshTopology>
+    </Mesh>
+    <MaterialInstance Name="lambert3" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>cncr.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default-normalmap.dds</Value>
+        </ParamString>
+    </MaterialInstance>
+    <MaterialInstance Name="lambert2" MaterialName="Default">
+        <ParamString Name="DiffuseTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>grassG1.tga</Value>
+        </ParamString>
+        <ParamString Name="NormalMapTexture" Type="Texture2D" InstanceParam="TRUE">
+            <Value>default-normalmap.dds</Value>
+        </ParamString>
+    </MaterialInstance>
+    <Frame Name="RootNode" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+        <Frame Name="Runway" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_Runway">
+                <AxisAlignedBoxBound Center="0.000000, 0.000000, 45.000000" Extents="2.500000, 0.000000, 50.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert3" MaterialName="lambert3" />
+            </Model>
+        </Frame>
+        <Frame Name="GroundPlane" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_GroundPlane">
+                <AxisAlignedBoxBound Center="0.674377, 0.000000, 6.128189" Extents="500.000000, 0.000000, 500.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+            </Model>
+        </Frame>
+        <Frame Name="WorldPlane" Matrix="1.000000, 0.000000, 0.000000, 0.000000, 0.000000, 1.000000, -0.000000, 0.000000, -0.000000, -0.000000, 1.000000, -0.000000, 0.000000, 0.000000, -0.000000, 1.000000">
+            <Model Mesh="Mesh_WorldPlane">
+                <AxisAlignedBoxBound Center="0.000000, 0.000000, 6.125000" Extents="2500.000000, 0.000000, 2500.000000" />
+                <SubsetMaterialMapping SubsetName="subset0_lambert2" MaterialName="lambert2" />
+            </Model>
+        </Frame>
+    </Frame>
+</XFileATG>

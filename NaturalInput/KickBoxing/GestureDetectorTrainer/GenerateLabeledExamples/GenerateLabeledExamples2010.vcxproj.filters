@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="GestureDetector">
+      <UniqueIdentifier>{a8092135-51c9-4fb9-9ffd-a5fdf3414111}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="GenerateLabeledExamples.cpp" />
+    <ClCompile Include="..\..\GestureDetector\ClassifierData.cpp">
+      <Filter>GestureDetector</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\GestureDetector\GestureDetector.cpp">
+      <Filter>GestureDetector</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\GestureDetector\MuscleTracking.cpp">
+      <Filter>GestureDetector</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\GestureDetector\ClassifierData.h">
+      <Filter>GestureDetector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\GestureDetector\Common.h">
+      <Filter>GestureDetector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\GestureDetector\GestureDetector.h">
+      <Filter>GestureDetector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\GestureDetector\MuscleTracking.h">
+      <Filter>GestureDetector</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\GestureDetector\RingBuffer.h">
+      <Filter>GestureDetector</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

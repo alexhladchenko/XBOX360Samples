@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="XED File Classes">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Precompiled Headers">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{df229d5f-1b34-4b46-9086-d194a709f388}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="File Transformations">
+      <UniqueIdentifier>{62eb1fc0-d132-4064-84e6-c92b13f19180}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CXEDFile.cpp">
+      <Filter>XED File Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="XEDFileIterators.cpp">
+      <Filter>XED File Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Precompiled Headers</Filter>
+    </ClCompile>
+    <ClCompile Include="RecordedData.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="TxConcatenateFiles.cpp">
+      <Filter>File Transformations</Filter>
+    </ClCompile>
+    <ClCompile Include="TxDump.cpp">
+      <Filter>File Transformations</Filter>
+    </ClCompile>
+    <ClCompile Include="TxInfo.cpp">
+      <Filter>File Transformations</Filter>
+    </ClCompile>
+    <ClCompile Include="TxTrimFile.cpp">
+      <Filter>File Transformations</Filter>
+    </ClCompile>
+    <ClCompile Include="Utility.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CXEDFile.h">
+      <Filter>XED File Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="XEDFileIterators.h">
+      <Filter>XED File Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Precompiled Headers</Filter>
+    </ClInclude>
+    <ClInclude Include="Utility.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CXEDFile.inl">
+      <Filter>XED File Classes</Filter>
+    </None>
+    <None Include="XEDFileIterators.inl">
+      <Filter>XED File Classes</Filter>
+    </None>
+    <None Include="Utility.inl">
+      <Filter>Precompiled Headers</Filter>
+    </None>
+  </ItemGroup>
+</Project>

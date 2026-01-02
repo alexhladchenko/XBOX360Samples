@@ -1,0 +1,83 @@
+<!-- Type 'XBRIGHTS.EXE <filename>' to see the rights for a specific file -->
+
+<Rights>
+    <Right Name="Sample Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSample Code, only for incorporation into one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Source Code Version of the Redistributable\nCode in source code form internally only, and only to create and maintain\none or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Redistributable Code" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce and incorporate the Object Code Version\nof Redistributable Code in object code form only in and as an inseparable\npart of the Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Source Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to reproduce, modify, and make derivative works of the\nSource Code Version of Tools, but only for internal use, and only to create\nand maintain one or more Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Object Code Version of Tools" English="Unless otherwise set forth in your Xbox 360 Development Kit License, that\nagreement allows you to use the Object Code Version of Tools internally\nonly for developing and testing Xbox 360 Software Titles.\n" Japanese=""/>
+    <Right Name="Third Party Code" English="Third Party Code may only be used in accordance with the license terms set\nforth in a third party license agreement that applies to such code, or in\naccordance with supplemental license terms provided by Microsoft that apply\nto such code.\n" Japanese=""/>
+    <File Name=".rights" Rights="Object Code Version of Tools"/>
+    <File Name="Aliasing7e3.hlsl" Rights="Sample Code"/>
+    <File Name="AdvancedCommandBuffers.hlsl" Rights="Sample Code"/>
+    <File Name="AdvancedXPS.hlsl" Rights="Sample Code"/>
+    <File Name="ArrayTexture.hlsl" Rights="Sample Code"/>
+    <File Name="AsyncPrecompiledCommandBuffers.hlsl" Rights="Sample Code"/>
+    <File Name="Blobs.hlsl" Rights="Sample Code"/>
+    <File Name="Cartoon.hlsl" Rights="Sample Code"/>
+    <File Name="ConquistadorPS.hlsl" Rights="Sample Code"/>
+    <File Name="CommonPS.hlsl" Rights="Sample Code"/>
+    <File Name="CommonVS.hlsl" Rights="Sample Code"/>
+    <File Name="CommonShaders.hlsl" Rights="Sample Code"/>
+    <File Name="DepthOfField.hlsl" Rights="Sample Code"/>
+    <File Name="DepthMapParticleStream.hlsl" Rights="Sample Code"/>
+    <File Name="DepthPreview.hlsl" Rights="Sample Code"/>
+    <File Name="DepthVisualizer.hlsl" Rights="Sample Code"/>
+    <File Name="DisplacementMap.hlsl" Rights="Sample Code"/>
+    <File Name="Dolphin.hlsl" Rights="Sample Code"/>
+    <File Name="FastBlockCompress.hlsl" Rights="Sample Code"/>
+    <File Name="FastBlockCompressGPU.hlsl" Rights="Sample Code"/>
+    <File Name="FastDepthRestore.hlsl" Rights="Sample Code"/>
+    <File Name="FastStencilFill.hlsl" Rights="Sample Code"/>
+    <File Name="FastUntile.hlsl" Rights="Sample Code"/>
+    <File Name="Font.hlsl" Rights="Sample Code"/>
+    <File Name="FloatDepth.hlsl" Rights="Sample Code"/>
+    <File Name="FluidFlow.hlsl" Rights="Sample Code"/>
+    <File Name="FluidFlow_Final.psh" Rights="Sample Code"/>
+    <File Name="Fur.hlsl" Rights="Sample Code"/>
+    <File Name="Gamepad.hlsl" Rights="Sample Code"/>
+    <File Name="Gamma.hlsl" Rights="Sample Code"/>
+    <File Name="Glass.hlsl" Rights="Sample Code"/>
+    <File Name="HDRLighting.hlsl" Rights="Sample Code"/>
+    <File Name="HLSLDebugging.hlsl" Rights="Sample Code"/>
+    <File Name="LightShafts_Backdrop.hlsl" Rights="Sample Code"/>
+    <File Name="LightShafts_Object.hlsl" Rights="Sample Code"/>
+    <File Name="LightShafts_Spotlight.hlsl" Rights="Sample Code"/>
+    <File Name="LightShafts_OverlayQuad.hlsl" Rights="Sample Code"/>
+    <File Name="LightShafts_VolVizShells.hlsl" Rights="Sample Code"/>
+    <File Name="MemoryMove.hlsl" Rights="Sample Code"/>
+    <File Name="MotionBasedBackgroundRemoval.hlsl" Rights="Sample Code"/>
+    <File Name="NuiViewer.hlsl" Rights="Sample Code"/>
+    <File Name="ParallaxMapping.hlsl" Rights="Sample Code"/>
+    <File Name="Particle.hlsl" Rights="Sample Code"/>
+    <File Name="Particle_Final.psh" Rights="Sample Code"/>
+    <File Name="PerPixelLighting.hlsl" Rights="Sample Code"/>
+    <File Name="Planet.hlsl" Rights="Sample Code"/>
+    <File Name="PointSprite.hlsl" Rights="Sample Code"/>
+    <File Name="PointSprite_Final.psh" Rights="Sample Code"/>
+    <File Name="PostProcess.hlsl" Rights="Sample Code"/>
+    <File Name="PostProcessTest.hlsl" Rights="Sample Code"/>
+    <File Name="PrecompiledCommandBuffers.hlsl" Rights="Sample Code"/>
+    <File Name="PredicatedTilingFullDepth.hlsl" Rights="Sample Code"/>
+    <File Name="PredicatedTilingMRT.hlsl" Rights="Sample Code"/>
+    <File Name="PredicatedTilingVPos.hlsl" Rights="Sample Code"/>
+    <File Name="RenderToTexture.hlsl" Rights="Sample Code"/>
+    <File Name="SampleStencilTexture.hlsl" Rights="Sample Code"/>
+    <File Name="ScreenSpaceAmbientOcclusion.hlsl" Rights="Sample Code"/>
+    <File Name="ShadowMap.hlsl" Rights="Sample Code"/>
+    <File Name="ShadowVolume.hlsl" Rights="Sample Code"/>
+    <File Name="SimpleTessellation.hlsl" Rights="Sample Code"/>
+    <File Name="SkinnedCharacter.hlsl" Rights="Sample Code"/>
+    <File Name="SoftParticles.hlsl" Rights="Sample Code"/>
+    <File Name="Terrain.hlsl" Rights="Sample Code"/>
+    <File Name="TextureMemoryView.hlsl" Rights="Sample Code"/>
+    <File Name="TriStrip.hlsl" Rights="Sample Code"/>
+    <File Name="TwoStageShadowMap.hlsl" Rights="Sample Code"/>
+    <File Name="VarianceShadowMaps.hlsl" Rights="Sample Code"/>
+    <File Name="VolumeFog.hlsl" Rights="Sample Code"/>
+    <File Name="XYZRHW_DIFFUSE_TEX0.hlsl" Rights="Sample Code"/>
+    <File Name="XYZ_DIFFUSE_TEX0.hlsl" Rights="Sample Code"/>
+    <File Name="ZSprite.hlsl" Rights="Sample Code"/>
+    <File Name="XuiEffect.hlsl" Rights="Sample Code"/>
+    <File Name="XuiAquatica.hlsl" Rights="Sample Code"/>
+</Rights>
